@@ -2,7 +2,7 @@
 
 ## Épicas de la aplicación Web
 
-1. (Médico) Registro de usuarios
+1. (Médico) Registro de médicos
 2. (Médico) Historias clínicas
 3. (Médico) Casos médicos
 4. (Médico) Agenda
