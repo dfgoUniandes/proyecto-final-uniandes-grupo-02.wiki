@@ -4,24 +4,24 @@ Fecha: 15/10/2022
 
 # INFORMACIÓN GENERAL
 ## 1. Antecedentes y descripción del proyecto
-* Descripción: 
+* **Descripción:** 
 DermoApp es un emprendimiento de base tecnológica que desea incursionar en el campo de la telemedicina, particularmente en el campo de la tele-dermatología. Donde sirva de puente entre paciente y especialista, encontrar especialistas cercanos a la zona de vivienda y seguimiento remote a problemas dermatológicos. Es importante anotar que un tipo de pacientes al que está dirigida la aplicación habita en zonas geográficamente distantes, donde un dermatólogo es difícil o imposible de conseguir. 
-* Patrocinador: MISO – Programa de Maestría de Ingeniería de Software.
-* Gerente del proyecto: 
-* Cliente: Universidad de los Andes. 
-* Responsable: Grupo 02 – Proyecto Final - Maestría de Ingeniería de Software.
-* Fecha de Inicio esperada: 16 de octubre del 2022.
-* Fecha de Fin esperada: 31 de marzo del 2022.
+* **Patrocinador:** MISO – Programa de Maestría de Ingeniería de Software.
+* **Gerente del proyecto:** 
+* **Cliente:** Universidad de los Andes. 
+* **Responsable:** Grupo 02 – Proyecto Final - Maestría de Ingeniería de Software.
+* **Fecha de Inicio esperada:** 16 de octubre del 2022.
+* **Fecha de Fin esperada:** 31 de marzo del 2022.
 
 ## 2. Definición del problema
 Dificultad para conseguir consultas dermatológicas en zonas geográficas distantes, encontrar especialistas cercanos a la zona de vivienda y seguimiento remote a problemas dermatológicos.
 
 ## 3. Definición de los objetivos
-* Objetivo general: 
+* **Objetivo general:** 
 Apoyar a pacientes con problemas dermatológicos en el diagnóstico y tratamiento de lesiones dermatológicas, así como en la localización de dermatólogos especializados cercanos a las zonas en las que habita un paciente, cuando sea posible.
-* Objetivos específicos:
-Unir a pacientes y doctores de forma que la distancia no sea un obstáculo para tener un primer diagnóstico en problemas dermatológicos.
-Seguimiento remoto a problemas dermatológicos.
+* **Objetivos específicos:**
+  * Unir a pacientes y doctores de forma que la distancia no sea un obstáculo para tener un primer diagnóstico en problemas dermatológicos.
+  * Seguimiento remoto a problemas dermatológicos.
 
 ## 4. Alcance
 * El primer contacto entre médico y paciente se da cuando el médico informa el diagnóstico al paciente.
