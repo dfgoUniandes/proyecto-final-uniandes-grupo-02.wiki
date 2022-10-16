@@ -9,7 +9,7 @@
 5. (Médico) Reportes
 6. (Médico) Diagnósticos
 
-## Features de la aplicación web
+### Features de la aplicación web
 
 1.1. Registro de médicos <br>
 1.1. Validación de médicos <br>
@@ -29,7 +29,7 @@
 2. (Paciente) Consultas
 3. (Paciente) Notificaciones
 
-## Features de la aplicación móvil
+### Features de la aplicación móvil
 
 1.1. Registro de médicos <br>
 2.1. Registro de consultas <br>
@@ -40,9 +40,11 @@
 
 1. (Servicio de ontología) Diagnóstico
 
-## Features de integraciones
+### Features de integraciones
 
 1.1. Diagnóstico automático <br>
+
+# Tabla de componentes
 
 |Componente|Épicas|Features|
 |:----|:----|:----|
