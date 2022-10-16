@@ -75,7 +75,7 @@ Se deben tener en cuenta decisiones de arquitectura relacionadas al menos con lo
   * El sistema debe estar disponible 7x24x365 El sistema debe garantizar que todos los datos enviados y almacenados no sean adulterados o modificados.
   * El sistema debe garantizar la confidencialidad de la información de los pacientes y no permitir la divulgación no autorizada de los mismos.
 
-## Identificación de riesgos
+## 8. Identificación de riesgos
 * A nivel técnico que los conceptos e informes presentados sean con mediciones incorrectas y poco reales.
   * La probabilidad de ocurrencia es media, ya que a pesar de que los requerimientos están  especificados para este punto las variables y el entendimiento del proyecto puede  cambiar según avanza el proyecto.
 * Al finalizar la implementación de la construcción de la plataforma existen muchos errores funcionales.
@@ -89,7 +89,7 @@ Se deben tener en cuenta decisiones de arquitectura relacionadas al menos con lo
 * Modificación de requerimientos iniciales respecto al alcance del proyecto. 
   * La probabilidad de ocurrencia es media, ya que los requerimientos iniciales pueden cambiar por agentes externos a la empresa
 
-## Stakeholders
+## 9. Stakeholders
 * Medicos
 * Usuarios o paciente de con problemas de dermatologicos.
 * Ingenieros en tecnologia para el desarrollo del sistema.
