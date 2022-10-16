@@ -1,6 +1,6 @@
 # DERMO APP
-## TELE-DERMATOLOGIA
-### 15/10/2022
+TELE-DERMATOLOGIA
+Fecha: 15/10/2022
 
 # INFORMACIÓN GENERAL
 ## 1. Antecedentes y descripción del proyecto
