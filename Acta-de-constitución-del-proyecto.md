@@ -74,3 +74,22 @@ Se deben tener en cuenta decisiones de arquitectura relacionadas al menos con lo
   * El sistema debe poder interactuar con diferentes servicios de Ontologías y modelos analíticos sin cambios en el software, solo mediante cambios en la configuración.
   * El sistema debe estar disponible 7x24x365 El sistema debe garantizar que todos los datos enviados y almacenados no sean adulterados o modificados.
   * El sistema debe garantizar la confidencialidad de la información de los pacientes y no permitir la divulgación no autorizada de los mismos.
+
+## Identificación de riesgos
+* A nivel técnico que los conceptos e informes presentados sean con mediciones incorrectas y poco reales.
+  * La probabilidad de ocurrencia es media, ya que a pesar de que los requerimientos están  especificados para este punto las variables y el entendimiento del proyecto puede  cambiar según avanza el proyecto.
+* Al finalizar la implementación de la construcción de la plataforma existen muchos errores funcionales.
+  * La probabilidad de ocurrencia es baja, ya que la gestión del proyecto también contempla un umbral de riesgos para esta clase de casos. 
+* Pruebas de control en la construcción de la plataforma no definidas correctamente. 
+  * La probabilidad de ocurrencia es media, ya que se utiliza una metodología ágil y de esta forma el control se vuelve parte de la retroalimentación del proceso. 
+* Se presentan retrasos con los requerimientos funcionales para la construcción de la plataforma.
+  * La probabilidad de ocurrencia es media, la gestión de proyecto asignó los suficientes recursos para que este caso no ocurra.
+* Se presentan retrasos en la entrega de la documentación técnica con respecto a los informes de rendimiento y análisis de capacidad instalada y arquitectura de la plataforma. 
+  * La probabilidad de ocurrencia es alta, como expusimos anteriormente mediante se avance el proyecto esto puede cambiar y generar retrasos.
+* Modificación de requerimientos iniciales respecto al alcance del proyecto. 
+  * La probabilidad de ocurrencia es media, ya que los requerimientos iniciales pueden cambiar por agentes externos a la empresa
+
+## Stakeholders
+* Medicos
+* Usuarios o paciente de con problemas de dermatologicos.
+* Ingenieros en tecnologia para el desarrollo del sistema.
