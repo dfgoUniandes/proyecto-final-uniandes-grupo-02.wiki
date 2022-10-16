@@ -31,7 +31,7 @@
 
 ### Features de la aplicación móvil
 
-1.1. Registro de médicos <br>
+1.1. Registro de usuarios <br>
 2.1. Registro de consultas <br>
 2.2. Tipo de diagnóstico <br>
 3.1 Notificaciones de diagnóstico <br>
