@@ -48,7 +48,7 @@
 
 |Componente|Épicas|Features|
 |:----|:----|:----|
-|Web|1. (Médico) Registro de usuarios|1.1. Registro de médicos|
+|Web|1. (Médico) Registro de médicos|1.1. Registro de médicos|
 | | |1.1. Validación de médicos|
 | |2. (Médico) Historias clínicas|2.1. Administrar historias clínicas|
 | | |2.2. Consultar historias clínicas|
