@@ -5,13 +5,13 @@ Fecha: 15/10/2022
 # INFORMACIÓN GENERAL
 ## 1. Antecedentes y descripción del proyecto
 * **Descripción:** 
-DermoApp es un emprendimiento de base tecnológica que desea incursionar en el campo de la telemedicina, particularmente en el campo de la tele-dermatología. Donde sirva de puente entre paciente y especialista, encontrar especialistas cercanos a la zona de vivienda y seguimiento remote a problemas dermatológicos. Es importante anotar que un tipo de pacientes al que está dirigida la aplicación habita en zonas geográficamente distantes, donde un dermatólogo es difícil o imposible de conseguir. 
+DermoApp es un emprendimiento de base tecnológica que desea incursionar en el campo de la telemedicina, particularmente en el campo de la tele-dermatología. Donde sirva de puente entre paciente y especialista, encontrar especialistas cercanos a la zona de vivienda y seguimiento remoto a problemas dermatológicos. Es importante anotar que un tipo de pacientes al que está dirigida la aplicación habita en zonas geográficamente distantes, donde un dermatólogo es difícil o imposible de conseguir. 
 * **Patrocinador:** MISO – Programa de Maestría de Ingeniería de Software.
 * **Gerente del proyecto:** 
 * **Cliente:** Universidad de los Andes. 
 * **Responsable:** Grupo 02 – Proyecto Final - Maestría de Ingeniería de Software.
 * **Fecha de Inicio esperada:** 16 de octubre del 2022.
-* **Fecha de Fin esperada:** 31 de marzo del 2022.
+* **Fecha de Fin esperada:** 31 de marzo del 2023.
 
 ## 2. Definición del problema
 Dificultad para conseguir consultas dermatológicas en zonas geográficas distantes, encontrar especialistas cercanos a la zona de vivienda y seguimiento remote a problemas dermatológicos.
