@@ -1,4 +1,4 @@
-# Épicas 
+# Épicas del proyecto Dermo App
 
 ## Épicas de la aplicación Web
 
