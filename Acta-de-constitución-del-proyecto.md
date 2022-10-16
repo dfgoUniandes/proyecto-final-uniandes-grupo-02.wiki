@@ -69,8 +69,8 @@ Se deben tener en cuenta decisiones de arquitectura relacionadas al menos con lo
 * Seguridad 
 * Interoperabilidad
 
-* * Se espera que una vez el paciente envíe un diagnóstico automático, recibe los resultados en menos de 4 segundos.
-* * Se espera que el sistema pueda iniciar operación con 1000 pacientes, y crezca en 10% mensual durante los siguientes 3 años. 
-* * El sistema debe poder interactuar con diferentes servicios de Ontologías y modelos analíticos sin cambios en el software, solo mediante cambios en la configuración.
-* * El sistema debe estar disponible 7x24x365 El sistema debe garantizar que todos los datos enviados y almacenados no sean adulterados o modificados.
-* * El sistema debe garantizar la confidencialidad de la información de los pacientes y no permitir la divulgación no autorizada de los mismos.
+  * Se espera que una vez el paciente envíe un diagnóstico automático, recibe los resultados en menos de 4 segundos.
+  * Se espera que el sistema pueda iniciar operación con 1000 pacientes, y crezca en 10% mensual durante los siguientes 3 años. 
+  * El sistema debe poder interactuar con diferentes servicios de Ontologías y modelos analíticos sin cambios en el software, solo mediante cambios en la configuración.
+  * El sistema debe estar disponible 7x24x365 El sistema debe garantizar que todos los datos enviados y almacenados no sean adulterados o modificados.
+  * El sistema debe garantizar la confidencialidad de la información de los pacientes y no permitir la divulgación no autorizada de los mismos.
