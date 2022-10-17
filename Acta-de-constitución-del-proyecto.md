@@ -101,3 +101,15 @@ Se deben tener en cuenta decisiones de arquitectura relacionadas al menos con lo
 * Medicos
 * Usuarios o paciente de con problemas de dermatologicos.
 * Ingenieros en tecnologia para el desarrollo del sistema.
+* Hospitales.
+* Clinicas de salud.
+* Ministerio de salud.
+* Especialistas dermatologicos.
+
+## 10. Hitos del proyecto
+* Octubre 2022 - Inicio del proyecto
+* Noviembre 2022 - Finalización de Documentación arquitectura del sistema.
+* Diciembre 2022 - Finalización de Documentación del sistema.
+* Enero 2023 - Inicio de desarrollo del sistema.
+* Febrero 2023 - Integración de componentes del sistema.
+* Marzo 2023 - Fin del proyecto
