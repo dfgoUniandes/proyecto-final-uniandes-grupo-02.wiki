@@ -3,6 +3,14 @@ TELE-DERMATOLOGIA <br>
 Fecha: 15/10/2022
 
 # INFORMACIÓN GENERAL
+## Integrantes
+| Integrante | Nombre                           | Correo Electronico                                                |
+| ---------- | -------------------------------- | ----------------------------------------------------------------- |
+| 1          | Diego Felipe Garcia Ortega       | [df.garciao1@uniandes.edu.co](mailto:df.garciao1@uniandes.edu.co) |
+| 2          | Oscar Enrique Cortes Medina      | [oe.cortes@uniandes.edu.co](mailto:oe.cortes@uniandes.edu.co)     |
+| 3          | Elkin Javier Rativa Ruiz         | [e.rativa@uniandes.edu.co](mailto:e.rativa@uniandes.edu.co)       |
+| 4          | Jorge Eduardon Pacheco Rodriguez | [je.pacheco@uniandes.edu.co](mailto:je.pacheco@uniandes.edu.co)   |
+
 ## 1. Antecedentes y descripción del proyecto
 * **Descripción:** 
 DermoApp es un emprendimiento de base tecnológica que desea incursionar en el campo de la telemedicina, particularmente en el campo de la tele-dermatología. Donde sirva de puente entre paciente y especialista, encontrar especialistas cercanos a la zona de vivienda y seguimiento remoto a problemas dermatológicos. Es importante anotar que un tipo de pacientes al que está dirigida la aplicación habita en zonas geográficamente distantes, donde un dermatólogo es difícil o imposible de conseguir. 
