@@ -98,8 +98,34 @@ El objetivo principal de este documento es mostrar los lineamientos con los cual
 | Nombre          | Tecnologías de backend                      |                                                                                             
 | --------------- | -------------------------------------------- |
  ID | R-006 |
-| Tipo            | Tecnología                                                                                             |
+| Tipo            | Tecnología                           |
 | Descripción     | Debido a la experiencia en el lenguaje de programación Python que tiene el equipo de trabajo el backend se realizará bajo este lenguaje. |
 | Establecida por | Equipo de trabajo                                 |
 | Alternativas    | Ninguna                                           |
-| Observaciones   | Ninguna                                                |
+| Observaciones   | Ninguna                                           |
+
+# 3. Puntos de vista
+
+## 3.1. Diagrama de contexto 
+
+![DiagramaContexto](https://user-images.githubusercontent.com/78925077/197423677-33cba7e5-5aa3-45c1-a74d-d308d3151ce5.jpg)
+
+### 3.1.1. Descripción del diagrama
+ 
+* Médico: Usuario especialista en dermatología capaz de dar diagnósticos y tratamientos.
+* Paciente: Usuario con problemas dermatológicos capaz de crear y solicitar diagnósticos.
+* DermoApp Web: Punto de acceso al sistema para los médicos desde el cual se puede hacer la gestión de consultas, agendas y demás funcionalidades.
+* DermoApp móvil: Punto de acceso al sistema para los pacientes desde el cual se podrán crear consultas médicas entre otras funcionalidades.
+* Servicios de ontologías: Servicio de ontología ofrecido por terceros.
+
+## 3.2. Diagrama de dominio
+
+![image](https://user-images.githubusercontent.com/78925077/197423727-af96d2b9-9cf0-4a70-9dce-d4c5ca28af15.png)
+
+## 3.3. Diagrama de componentes
+
+![image](https://user-images.githubusercontent.com/78925077/197423761-1841a4ab-a6d2-4e9c-ac69-fe9e238e830c.png)
+
+## 3.4. Diagrama de despliegue
+
+![image](https://user-images.githubusercontent.com/78925077/197423808-7e50874f-b479-4e06-98f8-19ff4d65e66f.png)
