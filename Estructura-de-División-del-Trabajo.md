@@ -8,13 +8,13 @@
 ## EDT Tabular
 
 EDT Tabular
-1.	Gerencia de proyectos
-> 1.1.	Planeación
-> > 1.1.1.	Acta de constitución
-> > 1.1.2.	Plan de gestión del alcance
-> > > > 1.1.2.1.	Definición del alcance
-> > > 1.1.3.	Plan de gestión de las comunicaciones
-> > > 1.1.4.	Plan de gestión del cronograma
+1.	Gerencia de proyectos<br>
+> 1.1.	Planeación<br>
+> > 1.1.1.	Acta de constitución<br>
+> > 1.1.2.	Plan de gestión del alcance<br>
+> > > > 1.1.2.1.	Definición del alcance<br>
+> > > 1.1.3.	Plan de gestión de las comunicaciones<br>
+> > > 1.1.4.	Plan de gestión del cronograma<br>
 > > > > 1.1.4.1.	Definición de las actividades
 > > > > 1.1.4.2.	Secuenciación de las actividades
 > > > 1.1.5.	Plan de la gestión de los riesgos
