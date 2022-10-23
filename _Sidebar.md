@@ -1,5 +1,5 @@
 # Home
-
+* (Equipo de trabajo)[https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki]
 # Generalidades Proyecto
 
 # Etapa preliminar
