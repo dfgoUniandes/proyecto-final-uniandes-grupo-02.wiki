@@ -13,6 +13,7 @@
 * [Acta de constitución](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Acta-de-constituci%C3%B3n-del-proyecto)
 > ## Alcance
 * [Listado de epicas](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Listado-de-%C3%89picas)
+* [Estructura de división de trabajo - EDT ](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Estructura-de-Divisi%C3%B3n-del-Trabajo)
 > ## Objetivos
 > ## Pruebas
 > ## Visión Arquitectura
