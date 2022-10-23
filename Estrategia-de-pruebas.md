@@ -1,5 +1,5 @@
 # Estrategia de pruebas
-
+# 1. Sistema bajo pruebas
 ### 1.1. Nombre Sistema: Dermo App
 ### 1.2. Versión: 1.0.0
 ## 1.3. Descripción 
@@ -36,3 +36,32 @@ DermoApp es un emprendimiento de base tecnológica que desea incursionar en el c
 * La aplicación debe poder filtrar y consultar las agendas.
 * La aplicación debe ser capaz de guardar un nuevo usuario.
 * La aplicación debe ser capaz de generar un diagnóstico según los síntomas del paciente.
+
+# 2. Contexto de la estrategia de pruebas
+## 2.1. Objetivos:
+### 2.1.1. Objetivos Backend:
+* B1. Definir y ejecutar pruebas unitarias en unittest de Python para cada función desarrollada de los componentes de backend
+### 2.1.2. Objetivos App Móvil:
+* M1. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de la app móvil en un ambiente real.
+* M2. Realizar pruebas manuales para identificar posibles problemas de usabilidad y accesibilidad que pueden afrontar los pacientes que usan la App móvil.
+* M3. Realizar pruebas de reconocimiento automático usando el Monkey_Cypress para identificar posibles errores que no fueron identificados mediante las pruebas manuales y las pruebas E2E en la aplicación móvil.
+
+
+2.1.3.	  Objetivos App Web:
+●	W1. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de la app web en un ambiente real.
+●	W2. Realizar pruebas manuales para identificar posibles problemas de usabilidad y accesibilidad que pueden afrontar los médicos que usan la aplicación web.
+●	W3. Realizar pruebas de reconocimiento automático usando el Monkey_Cypress para identificar posibles errores que no fueron identificados mediante las pruebas manuales y las pruebas E2E en la aplicación web.
+
+2.2.	Duración de la iteración de pruebas: 30 Enero 2023 - 19 Marzo 2023. 
+
+2.3.	Presupuesto de pruebas:
+
+2.3.1.	Recursos Humanos
+Para el desarrollo e implementación de la estrategia de pruebas se cuenta con los siguientes perfiles de testers:
+●	Tester 1: Tiene experiencia en el diseño y ejecución de pruebas usando APIs de automatización para pruebas como playwright y cypress para la ejecución de pruebas de reconocimiento y generación de reportes.
+●	Tester 2: Tiene experiencia en el diseño y ejecución de pruebas usando APIs de automatización para pruebas como playwright y cypress para la ejecución de pruebas de reconocimiento y generación de reportes.
+●	Tester 3: Tiene experiencia en diseño y ejecución de pruebas unitarias en Python usando las librerías de pruebas unitarias Unittest.
+●	Tester 4: Tiene experiencia en la instalación, configuración y ejecución de monkeys usando Monkey_Cypress para la realización de pruebas de reconocimiento automáticas.
+
+2.3.2.	Recursos Computacionales
+●	4 computadores personales: Intel core I7 4700, 16 GB RAM, 500 GB de almacenamiento, red de Internet 100 Mbps. Tiempo disponible: 8 horas / semana.
