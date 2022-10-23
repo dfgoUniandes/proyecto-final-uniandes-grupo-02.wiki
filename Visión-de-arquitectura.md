@@ -50,50 +50,56 @@ El objetivo principal de este documento es mostrar los lineamientos con los cual
 
 ## 2. Restricciones del proyecto
 
-| Nombre          | Aplicación móvil                                                                                          | ID | R-001 |
-| --------------- | --------------------------------------------------------------------------------------------------------- | -- | ----- |
+| Nombre          | Aplicación móvil                                                                                          |
+| --------------- | --------------------------------------------------------------------------------------------------------- |
+| ID | R-001 |
 | Tipo            | Negocio                                                                                                   |
 | Descripción     | Se requiere que los pacientes puedan ingresar a la solución únicamente por medio de una aplicación móvil. |
 | Establecida por | DermoApp                                                                                                  |
 | Alternativas    | Ninguna                                                                                                   |
 | Observaciones   | Ninguna                                                                                                   |
 
-| Nombre          | Desarrollo de la aplicación móvil                                                               | ID | R-002 |
-| --------------- | ----------------------------------------------------------------------------------------------- | -- | ----- |
+| Nombre          | Desarrollo de la aplicación móvil                                                               |
+| --------------- | ----------------------------------------------------------------------------------------------- |
+| ID | R-002 |
 | Tipo            | Tecnología                                                                                      |
 | Descripción     | La aplicación móvil debe funcionar inicialmente en dispositivos Android                         |
 | Establecida por | DermoApp                                                                                        |
 | Alternativas    | Ninguna                                                                                         |
 | Observaciones   | Se validará el desarrollo de la aplicación como una aplicación nativa o una aplicación hibrida. |
 
-| Nombre          | Interoperabilidad con servicios de ontologías                                                                                                                        | ID | R-003 |
-| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -- | ----- |
-| Tipo            | Negocio                                                                                                                                                              |
+| Nombre          | Interoperabilidad con servicios de ontologías          |                                                                                                              
+| --------------- | --------------------------------------------------------------------------------------------------------------- |
+| ID | R-003 |
+| Tipo            | Negocio                                                                                  |
 | Descripción     | El sistema debe poder interactuar con diferentes servicios de ontologías y modelos analíticos sin cambios en el software, solamente con cambios en la configuración. |
-| Establecida por | DermoApp                                                                                                                                                             |
-| Alternativas    | Ninguna                                                                                                                                                              |
-| Observaciones   | Ninguna                                                                                                                                                              |
+| Establecida por | DermoApp                                                                                |
+| Alternativas    | Ninguna                                                                                 |
+| Observaciones   | Ninguna                                                                                 |
 
-| Nombre          | Localización e internacionalización                                                                                                                    | ID | R-003 |
-| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -- | ----- |
-| Tipo            | Tecnología                                                                                                                                             |
+| Nombre          | Localización e internacionalización       |                                                                                                             
+| --------------- | ----------------------------------------------------------------| 
+| ID | R-004 |
+| Tipo            | Tecnología                                                                              |
 | Descripción     | La aplicación móvil debe poder las opciones de localización e internacionalización debido a que está orientada a pacientes y médicos de todo el mundo. |
-| Establecida por | DermoApp                                                                                                                                               |
-| Alternativas    | Ninguna                                                                                                                                                |
-| Observaciones   | Ninguna                                                                                                                                                |
+| Establecida por | DermoApp                                                                                    |
+| Alternativas    | Ninguna                                                                                           |
+| Observaciones   | Ninguna                                                                      |
 
-| Nombre          | Aplicativo web                                                        | ID | R-003 |
-| --------------- | --------------------------------------------------------------------- | -- | ----- |
+| Nombre          | Aplicativo web                                                        |
+| --------------- | --------------------------------------------------------------------- |
+| ID | R-005 |
 | Tipo            | Negocio                                                               |
 | Descripción     | La aplicación de acceso para los médicos debe ser una aplicación web. |
 | Establecida por | DermoApp                                                              |
 | Alternativas    | Ninguna                                                               |
 | Observaciones   | Ninguna                                                               |
 
-| Nombre          | Tecnologías de backend                                                                                                                   | ID | R-003 |
-| --------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | -- | ----- |
-| Tipo            | Tecnología                                                                                                                               |
+| Nombre          | Tecnologías de backend                      |                                                                                             
+| --------------- | -------------------------------------------- |
+ ID | R-006 |
+| Tipo            | Tecnología                                                                                             |
 | Descripción     | Debido a la experiencia en el lenguaje de programación Python que tiene el equipo de trabajo el backend se realizará bajo este lenguaje. |
-| Establecida por | Equipo de trabajo                                                                                                                        |
-| Alternativas    | Ninguna                                                                                                                                  |
-| Observaciones   | Ninguna                                                                                                                                  |
+| Establecida por | Equipo de trabajo                                 |
+| Alternativas    | Ninguna                                           |
+| Observaciones   | Ninguna                                                |
