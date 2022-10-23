@@ -8,9 +8,9 @@
 # Etapa preliminar
 > ## Inicio de proyecto
 * [Acta de constitución](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Acta-de-constituci%C3%B3n-del-proyecto)
-## Alcance
-## Objetivos
-## Pruebas
-## Visión Arquitectura
+> ## Alcance
+> ## Objetivos
+> ## Pruebas
+> ## Visión Arquitectura
 
 # Etapa desarrollo
