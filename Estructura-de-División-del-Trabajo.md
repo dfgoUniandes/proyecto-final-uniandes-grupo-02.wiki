@@ -11,7 +11,7 @@
 ### 1.1.Planeación<br>
 * #### 1.1.1. Acta de constitución<br>
 * #### 1.1.2. Plan de gestión del alcance<br>
-**  1.1.2.1. Definición del alcance<br>
+* *  1.1.2.1. Definición del alcance<br>
 #### 1.1.3. Plan de gestión de las comunicaciones<br>
 #### 1.1.4. Plan de gestión del cronograma<br>
     1.1.4.1. Definición de las actividades<br>
