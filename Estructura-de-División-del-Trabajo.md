@@ -81,33 +81,33 @@
   * #### 3.5.4 Revisión del entregable Sprint 4
   * #### 3.5.5 Retrospectiva Sprint 4
 
-4.	Recursos tecnológicos
-4.1.	Infraestructura
-4.1.1.	AWS
-4.1.1.1.	AWS RDS - Motores de bases de datos.
-4.1.1.2.	AWS EKS - Microservicio de registro.
-4.1.1.3.	AWS EKS - Microservicio de historia clínica.
-4.1.1.4.	AWS EKS - Microservicio de agenda.
-4.1.1.5.	AWS EKS - Microservicio de notificaciones.
-4.2.	Seguridad
-4.2.1.	Certificados de seguridad.
-4.2.2.	Configuración de firewall.
-4.2.3.	Configuración de roles y accesos.
+## 4.	Recursos tecnológicos
+### 4.1.	Infraestructura
+  * #### 4.1.1.	AWS
+    * 4.1.1.1.	AWS RDS - Motores de bases de datos.
+    * 4.1.1.2.	AWS EKS - Microservicio de registro.
+    * 4.1.1.3.	AWS EKS - Microservicio de historia clínica.
+    * 4.1.1.4.	AWS EKS - Microservicio de agenda.
+    * 4.1.1.5.	AWS EKS - Microservicio de notificaciones.
+### 4.2.	Seguridad
+  * #### 4.2.1.	Certificados de seguridad.
+  * #### 4.2.2.	Configuración de firewall.
+  * #### 4.2.3.	Configuración de roles y accesos.
 
-5.	Gestion de Usuario
-5.1.	Capacitación al usuario
-5.1.1.	Manual del usuario
-5.1.2.	Plan de interacción con el usuario
+## 5.	Gestion de Usuario
+## 5.1.	Capacitación al usuario
+  * #### 5.1.1.	Manual del usuario
+  * #### 5.1.2.	Plan de interacción con el usuario
 
-6.	Pruebas de implementación
-6.1 Pruebas de carga y estrés.
-	6.1.1 Plan de pruebas de carga y estrés.
-	6.1.2 Implementación de pruebas de carga y estrés.
-	6.1.3 Resultados de pruebas de carga y estrés.
-	6.1.4 Ajustes por pruebas de carga y estrés.
-6.2 Pruebas de software.
-	6.2.1 Plan de pruebas de software.
-		6.2.1.1 Pruebas unitarias.
-	6.2.2 Implementación de pruebas de software.
-	6.2.3 Resultados de pruebas de software.
-	6.2.4 Ajustes y correcciones por pruebas software.
+## 6. Pruebas de implementación
+### 6.1 Pruebas de carga y estrés.
+  * #### 6.1.1 Plan de pruebas de carga y estrés.
+  * #### 6.1.2 Implementación de pruebas de carga y estrés.
+  * #### 6.1.3 Resultados de pruebas de carga y estrés.
+  * #### 6.1.4 Ajustes por pruebas de carga y estrés.
+### 6.2 Pruebas de software.
+  * #### 6.2.1 Plan de pruebas de software.
+    *6.2.1.1 Pruebas unitarias.
+  * #### 6.2.2 Implementación de pruebas de software.
+  * #### 6.2.3 Resultados de pruebas de software.
+  * #### 6.2.4 Ajustes y correcciones por pruebas software.
