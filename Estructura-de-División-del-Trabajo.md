@@ -12,27 +12,27 @@
   * #### 1.1.1. Acta de constitución<br>
   * #### 1.1.2. Plan de gestión del alcance<br>
     * 1.1.2.1. Definición del alcance<br>
-#### 1.1.3. Plan de gestión de las comunicaciones<br>
-#### 1.1.4. Plan de gestión del cronograma<br>
-    1.1.4.1. Definición de las actividades<br>
-    1.1.4.2. Secuenciación de las actividades<br>
-> 1.1.5. Plan de la gestión de los riesgos<br>
-    1.1.5.1. Identificación de los riesgos<br>
-> 1.1.6. Plan de la identificación de Stakeholders
-> > > > 1.1.6.1.	Análisis para el involucramiento de los interesados
-* 1.2.	Ejecución
-> > > 1.2.1.	Dirección del trabajo.
-> > > > 1.2.1.1.	Dirección del equipo.
-1.2.2.	Gestión del conocimiento.
-1.3.	Monitoreo y control.
-1.3.1.	Control de cambios.
-1.3.1.1.	Control integrado de cambios.
-1.3.2.	Control del alcance.
-1.3.2.1.	Validación del alcance.
-1.3.3.	Control del tiempo.
-1.3.3.1.	Control del cronograma
-1.4.	Cierre
-1.4.1.	Cierre del proyecto.
+  * #### 1.1.3. Plan de gestión de las comunicaciones<br>
+  * #### 1.1.4. Plan de gestión del cronograma<br>
+    * 1.1.4.1. Definición de las actividades<br>
+    * 1.1.4.2. Secuenciación de las actividades<br>
+  * #### 1.1.5. Plan de la gestión de los riesgos<br>
+    * 1.1.5.1. Identificación de los riesgos<br>
+  * #### 1.1.6. Plan de la identificación de Stakeholders
+    * 1.1.6.1. Análisis para el involucramiento de los interesados
+### 1.2. Ejecución
+  * #### 1.2.1.	Dirección del trabajo.
+    * 1.2.1.1.	Dirección del equipo.
+  * #### 1.2.2.	Gestión del conocimiento.
+### 1.3.	Monitoreo y control.
+  * #### 1.3.1.	Control de cambios.
+    * 1.3.1.1.	Control integrado de cambios.
+  * #### 1.3.2.	Control del alcance.
+    * 1.3.2.1.	Validación del alcance.
+  * #### 1.3.3.	Control del tiempo.
+    * 1.3.3.1.	Control del cronograma
+### 1.4.	Cierre
+  * #### 1.4.1.	Cierre del proyecto.
 
 2.	Documentación de Requisitos
 2.1 Documentación análisis de infraestructura. 
