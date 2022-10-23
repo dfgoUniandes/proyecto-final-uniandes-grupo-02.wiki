@@ -15,6 +15,10 @@
 * [Listado de epicas](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Listado-de-%C3%89picas)
 * [Estructura de división de trabajo - EDT ](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Estructura-de-Divisi%C3%B3n-del-Trabajo)
 > ## Objetivos
+* [Objetivos de negocio](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Objetivos-de-negocio)
+* [Restricciones de negocio]()
+* [Restricciones de tecnologia]()
+* [Requisitos de calidad]()
 > ## Pruebas
 > ## Visión Arquitectura
 
