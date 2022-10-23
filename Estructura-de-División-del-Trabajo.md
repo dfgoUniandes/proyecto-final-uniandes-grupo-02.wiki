@@ -9,7 +9,7 @@
 
 EDT Tabular
 1.Gerencia de proyectos<br>
-> 1.1.Planeación<br>
+* 1.1.Planeación<br>
 > > 1.1.1. Acta de constitución<br>
 > > 1.1.2. Plan de gestión del alcance<br>
 > > > 1.1.2.1. Definición del alcance<br>
@@ -21,7 +21,7 @@ EDT Tabular
 > > > > 1.1.5.1.	Identificación de los riesgos
 > > > 1.1.6.	Plan de la identificación de Stakeholders
 > > > > 1.1.6.1.	Análisis para el involucramiento de los interesados
-> > 1.2.	Ejecución
+* 1.2.	Ejecución
 > > > 1.2.1.	Dirección del trabajo.
 > > > > 1.2.1.1.	Dirección del equipo.
 1.2.2.	Gestión del conocimiento.
