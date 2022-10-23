@@ -13,17 +13,17 @@ EDT Tabular
 > > 1.1.1.	Acta de constitución
 > > 1.1.2.	Plan de gestión del alcance
 > > > > 1.1.2.1.	Definición del alcance
-1.1.3.	Plan de gestión de las comunicaciones
-1.1.4.	Plan de gestión del cronograma
-1.1.4.1.	Definición de las actividades
-1.1.4.2.	Secuenciación de las actividades
-1.1.5.	Plan de la gestión de los riesgos
-1.1.5.1.	Identificación de los riesgos
-1.1.6.	Plan de la identificación de Stakeholders
-1.1.6.1.	Análisis para el involucramiento de los interesados
-1.2.	Ejecución
-1.2.1.	Dirección del trabajo.
-1.2.1.1.	Dirección del equipo.
+> > > 1.1.3.	Plan de gestión de las comunicaciones
+> > > 1.1.4.	Plan de gestión del cronograma
+> > > > 1.1.4.1.	Definición de las actividades
+> > > > 1.1.4.2.	Secuenciación de las actividades
+> > > 1.1.5.	Plan de la gestión de los riesgos
+> > > > 1.1.5.1.	Identificación de los riesgos
+> > > 1.1.6.	Plan de la identificación de Stakeholders
+> > > > 1.1.6.1.	Análisis para el involucramiento de los interesados
+> > 1.2.	Ejecución
+> > > 1.2.1.	Dirección del trabajo.
+> > > > 1.2.1.1.	Dirección del equipo.
 1.2.2.	Gestión del conocimiento.
 1.3.	Monitoreo y control.
 1.3.1.	Control de cambios.
