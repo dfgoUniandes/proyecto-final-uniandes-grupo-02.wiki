@@ -140,4 +140,6 @@ Para el desarrollo e implementación de la estrategia de pruebas se cuenta con l
 
 ### 2.5.2 Distribución de esfuerzo - estrategia final
 
+Enlace Diagrama de Gantt [Distribucion de esfuerzo](https://drive.google.com/file/d/1vxaCzoy5hn7jCEYQcTbqfL0rHmfB7RVi/view?usp=sharing)
 
+![Gantt-PruebasGrupo02](https://user-images.githubusercontent.com/78925077/197423215-2e5b1d15-af2b-40ea-92e2-7c7dcbb614cf.png)
