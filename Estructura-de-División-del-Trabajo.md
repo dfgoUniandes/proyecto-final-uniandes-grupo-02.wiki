@@ -107,7 +107,7 @@
   * #### 6.1.4 Ajustes por pruebas de carga y estrés.
 ### 6.2 Pruebas de software.
   * #### 6.2.1 Plan de pruebas de software.
-    *6.2.1.1 Pruebas unitarias.
+    * 6.2.1.1 Pruebas unitarias.
   * #### 6.2.2 Implementación de pruebas de software.
   * #### 6.2.3 Resultados de pruebas de software.
   * #### 6.2.4 Ajustes y correcciones por pruebas software.
