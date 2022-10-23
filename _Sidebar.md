@@ -17,7 +17,7 @@
 > ## Objetivos
 * [Objetivos de negocio](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Objetivos-de-negocio)
 * [Restricciones de negocio](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Restricciones-de-negocio)
-* [Restricciones de tecnologia]()
+* [Restricciones de tecnologia](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Restricciones-de-tecnolog%C3%ADa)
 * [Requisitos de calidad]()
 > ## Pruebas
 > ## Visión Arquitectura
