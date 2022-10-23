@@ -24,7 +24,9 @@
 * [Requisitos de calidad](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Requisitos-de-Calidad)
 
 > ## Pruebas
+* [Estrategia de pruebas](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Estrategia-de-pruebas)
 
 > ## Visión Arquitectura
 * [Visión de arquitectura](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Visión-de-arquitectura)
+
 # Etapa desarrollo
