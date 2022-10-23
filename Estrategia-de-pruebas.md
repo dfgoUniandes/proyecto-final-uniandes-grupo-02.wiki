@@ -67,3 +67,77 @@ Para el desarrollo e implementación de la estrategia de pruebas se cuenta con l
 
 ### 2.3.2.	Recursos Computacionales
 * 4 computadores personales: Intel core I7 4700, 16 GB RAM, 500 GB de almacenamiento, red de Internet 100 Mbps. Tiempo disponible: 8 horas / semana.
+
+## 2.4.	TNT (Técnicas, Niveles y Tipos) de pruebas:
+| **Técnica**                                   | **Nivel** | **Tipo**    | **Objetivo** |
+| --------------------------------------------- | --------- | ----------- | ------------ |
+| API Automatización Cypress                    | Sistema   | Funcionales | M1 W1       |
+| Libreria de Pruebas unitarias de Unittest     | Unidad    | Caja blanca | B1           |
+| Pruebas Manuales                              | Sistema   | Funcionales | M2 W2       |
+| Pruebas de reconocimiento con Monkey\_Cypress | Sistema   | Caja negra  | M3 W3       |
+| Pruebas de carga                              | Sistema   | Funcionales | B2           |
+
+## 2.5.	Distribución de Esfuerzo
+
+### 2.5.1 Lista de Actividades
+
+#### **B1. Definir y ejecutar pruebas unitarias en unittest de Python para cada función desarrollada de los componentes de backend:**
+* Instalación de la librería de Python Unittest en los proyectos de Python.
+* Creación del archivo de Python para las pruebas unitarias
+* Selección de las funciones a las cuales se le diseñarán las pruebas unitarias.
+* Definición de los casos de prueba que se implementaran en las pruebas unitarias
+* Creación de las pruebas unitarias basado en los casos de prueba definidos.
+* Ejecución de pruebas unitarias y verificación de los resultados de las mismas.
+
+#### **B2. Definir y ejecutar pruebas de carga a través de JMeter hacía el Backend de la aplicación.**
+* Instalación de JMeter.
+* Creación del archivo de JMeter con las pruebas de carga.
+* Selección de las funciones a las cuales se le diseñarán las pruebas de carga.
+* Creación de las pruebas de carga basado en los casos de prueba definidos.
+* Ejecución de pruebas de carga y verificación de los resultados de las mismas.
+
+#### **M1. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de la app móvil en un ambiente real.**
+* Preparación y configuración de la herramienta Cypress.
+* Verificación de código para pruebas E2E en la herramienta Cypress.
+* Ejecución de pruebas E2E en la herramienta Cypress.
+* Análisis de resultados de pruebas E2E en la herramienta Cypress.
+* Corrección de código, si es necesario por pruebas fallidas en la herramienta Cypress.
+* Validación de la generación de reportes y tomas de screenshots en la herramienta Cypress.
+
+#### **M2. Realizar pruebas manuales para identificar posibles problemas de usabilidad y accesibilidad que pueden afrontar los pacientes que usan la App móvil.**
+* Realizar el inventario de pruebas manuales basado en las funcionalidades desarrolladas para la aplicación móvil
+* Ejecutar las pruebas definidas en el inventario de pruebas.
+* Documentar los resultados de cada prueba en el documento de inventario de pruebas
+
+#### **M3. Realizar pruebas de reconocimiento automático usando el Monkey_Cypress para identificar posibles errores que no fueron identificados mediante las pruebas manuales y las pruebas E2E en la aplicación móvil.**
+* Preparación y configuración de la herramienta Cypress.
+* Verificación de código para pruebas de reconocimiento usando el Monkey en la herramienta Cypress.
+* Ejecución de pruebas de reconocimiento Monkey en la herramienta Cypress.
+* Análisis de resultados de pruebas en Monkey en la herramienta Cypress.
+* Corrección de código, si es necesario por pruebas fallidas generadas por los Monkey.
+* Validación de la generación de reportes en las pruebas Monkey.
+
+#### **W1. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de la app web en un ambiente real.**
+* Preparación y configuración de la herramienta Cypress.
+* Verificación de código para pruebas E2E en la herramienta Cypress.
+* Ejecución de pruebas E2E en la herramienta Cypress.
+* Análisis de resultados de pruebas E2E en la herramienta Cypress.
+* Corrección de código, si es necesario por pruebas fallidas en la herramienta Cypress.
+* Validación de la generación de reportes y tomas de screenshots en la herramienta Cypress.
+
+#### **W2. Realizar pruebas manuales para identificar posibles problemas de usabilidad y accesibilidad que pueden afrontar los médicos que usan la aplicación web.**
+* Realizar el inventario de pruebas manuales basado en las funcionalidades desarrolladas para la aplicación móvil
+* Ejecutar las pruebas definidas en el inventario de pruebas.
+* Documentar los resultados de cada prueba en el documento de inventario de pruebas
+
+#### **W3. Realizar pruebas de reconocimiento automático usando el Monkey_Cypress para identificar posibles errores que no fueron identificados mediante las pruebas manuales y las pruebas E2E en la aplicación web.**
+* Preparación y configuración de la herramienta Cypress.
+* Verificación de código para pruebas de reconocimiento usando el Monkey en la herramienta Cypress.
+* Ejecución de pruebas de reconocimiento Monkey en la herramienta Cypress.
+* Análisis de resultados de pruebas en Monkey en la herramienta Cypress.
+* Corrección de código, si es necesario por pruebas fallidas generadas por los Monkey.
+* Validación de la generación de reportes en las pruebas Monkey.
+
+### 2.5.2 Distribución de esfuerzo - estrategia final
+
+
