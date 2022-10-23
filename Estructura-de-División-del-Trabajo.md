@@ -10,16 +10,16 @@
 EDT Tabular
 1.Gerencia de proyectos<br>
 * 1.1.Planeación<br>
-> > 1.1.1. Acta de constitución<br>
-> > 1.1.2. Plan de gestión del alcance<br>
-> > > 1.1.2.1. Definición del alcance<br>
-> > 1.1.3. Plan de gestión de las comunicaciones<br>
-> > 1.1.4. Plan de gestión del cronograma<br>
-> > > 1.1.4.1. Definición de las actividades
-> > > 1.1.4.2. Secuenciación de las actividades
-> > 1.1.5. Plan de la gestión de los riesgos
-> > > > 1.1.5.1.	Identificación de los riesgos
-> > > 1.1.6.	Plan de la identificación de Stakeholders
+> 1.1.1. Acta de constitución<br>
+> 1.1.2. Plan de gestión del alcance<br>
+    1.1.2.1. Definición del alcance<br>
+> 1.1.3. Plan de gestión de las comunicaciones<br>
+> 1.1.4. Plan de gestión del cronograma<br>
+    1.1.4.1. Definición de las actividades<br>
+    1.1.4.2. Secuenciación de las actividades<br>
+> 1.1.5. Plan de la gestión de los riesgos<br>
+    1.1.5.1. Identificación de los riesgos<br>
+> 1.1.6. Plan de la identificación de Stakeholders
 > > > > 1.1.6.1.	Análisis para el involucramiento de los interesados
 * 1.2.	Ejecución
 > > > 1.2.1.	Dirección del trabajo.
