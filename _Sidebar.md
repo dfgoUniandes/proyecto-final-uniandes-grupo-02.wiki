@@ -1,6 +1,8 @@
 # Home
 * [Presentacion del proyecto](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki)
-* [Equipo de trabajo](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Equipo-de-trabajo)
+> ## Equipo de trabajo
+* [Integrantes del equipo](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Equipo-de-trabajo)
+* [Acuerdos de trabajo](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Acuerdos-de-trabajo)
 
 # Generalidades Proyecto
 * [Enunciado del proyecto](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Enunciado-del-proyecto)
