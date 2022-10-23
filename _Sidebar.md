@@ -9,17 +9,22 @@
 * [Enunciado del proyecto](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Enunciado-del-proyecto)
 
 # Etapa preliminar
+
 > ## Inicio de proyecto
 * [Acta de constitución](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Acta-de-constituci%C3%B3n-del-proyecto)
+
 > ## Alcance
 * [Listado de epicas](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Listado-de-%C3%89picas)
 * [Estructura de división de trabajo - EDT ](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Estructura-de-Divisi%C3%B3n-del-Trabajo)
+
 > ## Objetivos
 * [Objetivos de negocio](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Objetivos-de-negocio)
 * [Restricciones de negocio](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Restricciones-de-negocio)
 * [Restricciones de tecnologia](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Restricciones-de-tecnolog%C3%ADa)
-* [Requisitos de calidad]()
+* [Requisitos de calidad](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Requisitos-de-Calidad)
+
 > ## Pruebas
+
 > ## Visión Arquitectura
 
 # Etapa desarrollo
