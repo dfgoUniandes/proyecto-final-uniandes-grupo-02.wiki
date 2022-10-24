@@ -143,6 +143,6 @@ El tiempo disponible de cada tester para pruebas es de 3h/semana.
 
 ### 2.5.2 Distribución de esfuerzo - estrategia final
 
-Enlace Diagrama de Gantt [Distribucion de esfuerzo](https://drive.google.com/file/d/1vxaCzoy5hn7jCEYQcTbqfL0rHmfB7RVi/view?usp=sharing)
+Enlace Diagrama de Gantt [Distribucion de esfuerzo](https://drive.google.com/file/d/19FoiLXEyCHQaLRJFoiGnvzbQs4-eU0hq/view?usp=sharing)
 
-![Gantt-PruebasGrupo02](https://user-images.githubusercontent.com/78925077/197423215-2e5b1d15-af2b-40ea-92e2-7c7dcbb614cf.png)
+![Gantt-PruebasGrupo02](https://user-images.githubusercontent.com/78925077/197432949-e6bd9cbd-0051-4bc6-beaa-d1dc442458b4.png)
