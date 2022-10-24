@@ -43,6 +43,7 @@ DermoApp es un emprendimiento de base tecnológica que desea incursionar en el c
 
 ### 2.1.1. Objetivos Backend:
 * B1. Definir y ejecutar pruebas unitarias en unittest de Python para cada función desarrollada de los componentes de backend
+* B2. Definir y ejecutar pruebas de carga a través de JMeter hacía el Backend de la aplicación.
 
 ### 2.1.2. Objetivos App Móvil:
 * M1. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de la app móvil en un ambiente real.
@@ -54,7 +55,7 @@ DermoApp es un emprendimiento de base tecnológica que desea incursionar en el c
 * W2. Realizar pruebas manuales para identificar posibles problemas de usabilidad y accesibilidad que pueden afrontar los médicos que usan la aplicación web.
 * W3. Realizar pruebas de reconocimiento automático usando el Monkey_Cypress para identificar posibles errores que no fueron identificados mediante las pruebas manuales y las pruebas E2E en la aplicación web.
 
-## 2.2. Duración de la iteración de pruebas: 30 Enero 2023 - 19 Marzo 2023. 
+## 2.2. Duración de la iteración de pruebas: 27 Febrero 2023 - 19 Marzo 2023. 
 
 ## 2.3.Presupuesto de pruebas:
 
@@ -64,6 +65,8 @@ Para el desarrollo e implementación de la estrategia de pruebas se cuenta con l
 * Tester 2: Tiene experiencia en el diseño y ejecución de pruebas usando APIs de automatización para pruebas como playwright y cypress para la ejecución de pruebas de reconocimiento y generación de reportes.
 * Tester 3: Tiene experiencia en diseño y ejecución de pruebas unitarias en Python usando las librerías de pruebas unitarias Unittest.
 * Tester 4: Tiene experiencia en la instalación, configuración y ejecución de monkeys usando Monkey_Cypress para la realización de pruebas de reconocimiento automáticas.
+
+El tiempo disponible de cada tester para pruebas es de 3h/semana. 
 
 ### 2.3.2.	Recursos Computacionales
 * 4 computadores personales: Intel core I7 4700, 16 GB RAM, 500 GB de almacenamiento, red de Internet 100 Mbps. Tiempo disponible: 8 horas / semana.
