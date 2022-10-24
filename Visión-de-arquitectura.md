@@ -104,6 +104,15 @@ El objetivo principal de este documento es mostrar los lineamientos con los cual
 | Alternativas    | Ninguna                                           |
 | Observaciones   | Ninguna                                           |
 
+## 2.2 Esfuerzo estimado para construir la aplicación.
+
+* Duración de actividades para inicio de proyecto: 4 semanas 
+* Duración de actividades para planificación de proyecto: 4 semanas
+* Duración de actividades para sprint 1: 2 semanas
+* Duración de actividades para sprint 2: 2 semanas
+* Duración de actividades para sprint 3: 2 semanas
+* Duración de actividades para cierre de proyecto: 2 semanas  
+
 # 3. Puntos de vista
 
 ## 3.1. Diagrama de contexto 
