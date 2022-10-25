@@ -22,7 +22,7 @@ DermoApp es un emprendimiento de base tecnológica que desea incursionar en el c
 * **Fecha de Fin esperada:** 31 de marzo del 2023.
 
 ## 2. Definición del problema
-Dificultad para conseguir consultas dermatológicas en zonas geográficas distantes, encontrar especialistas cercanos a la zona de vivienda y seguimiento remote a problemas dermatológicos.
+Dificultad para conseguir consultas dermatológicas en zonas geográficas distantes, encontrar especialistas cercanos a la zona de vivienda y seguimiento remoto a problemas dermatológicos.
 
 ## 3. Definición de los objetivos
 * **Objetivo general:** 
