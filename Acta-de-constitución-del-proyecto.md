@@ -37,8 +37,8 @@ Apoyar a pacientes con problemas dermatológicos en el diagnóstico y tratamient
 * Si el paciente acepta el diagnóstico, puede solicitar el tratamiento con el médico, en cuyo caso debe realizar el pago de la consulta. El Sistema coordina la cita presencial entre médico y paciente
 * Si el paciente está en una zona geográfica de difícil acceso, el medico decide si quiere cobrar o no por la consulta.
 * Si las condiciones de comunicación son viables, se realiza una consulta virtual o se le manda el tratamiento a la aplicación del paciente
-* El paciente pude indicar al médico inquietudes sobre su tratamiento o reacciones que tenga asociadas al tratamiento.
-* Los médicos especialistas interactúan con el sisma únicamente a través de la aplicación Web. 
+* El paciente puede indicar al médico inquietudes sobre su tratamiento o reacciones que tenga asociadas al tratamiento.
+* Los médicos especialistas interactúan con el sistema únicamente a través de la aplicación Web. 
 * En esta aplicación los médicos pueden llevar la historia clínica de sus pacientes, todos los casos y tratamientos que han tenido con cada uno de ellos y las imágenes de soporte de cada caso. 
 * La aplicación Web le permite a un especialista ingresar y actualizar su información personal y profesional. 
 * La aplicación web le permite a los médicos visualizar su agenda para los próximos meses, así como realizar búsquedas de pacientes por diferentes criterios.
