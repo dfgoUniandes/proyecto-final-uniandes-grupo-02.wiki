@@ -1,7 +1,7 @@
 # Estrategia de pruebas
 # 1. Sistema bajo pruebas
 ### 1.1. Nombre Sistema: Dermo App
-### 1.2. Versión: 1.0.0
+### 1.2. Versión: 1.0.1
 ## 1.3. Descripción 
 DermoApp es un emprendimiento de base tecnológica que desea incursionar en el campo de la telemedicina, particularmente en el campo de la tele-dermatología. Donde sirva de puente entre paciente y especialista, encontrar especialistas cercanos a la zona de vivienda y seguimiento remoto a problemas dermatológicos. Es importante anotar que un tipo de pacientes al que está dirigida la aplicación habita en zonas geográficamente distantes, donde un dermatólogo es difícil o imposible de conseguir.
 
@@ -46,14 +46,16 @@ DermoApp es un emprendimiento de base tecnológica que desea incursionar en el c
 * B2. Definir y ejecutar pruebas de carga a través de JMeter hacía el Backend de la aplicación.
 
 ### 2.1.2. Objetivos App Móvil:
-* M1. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de la app móvil en un ambiente real.
-* M2. Realizar pruebas manuales para identificar posibles problemas de usabilidad y accesibilidad que pueden afrontar los pacientes que usan la App móvil.
-* M3. Realizar pruebas de reconocimiento automático usando el Monkey_Cypress para identificar posibles errores que no fueron identificados mediante las pruebas manuales y las pruebas E2E en la aplicación móvil.
+* M1. Definir y ejecutar pruebas unitarias usando el framework de pruebas de Jasmine (Pruebas de Ionic/Angular) para cada componente desarrollado en la aplicación móvil.
+* M2. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de la app móvil en un ambiente real.
+* M3. Realizar pruebas manuales para identificar posibles problemas de usabilidad y accesibilidad que pueden afrontar los pacientes que usan la App móvil.
+* M4. Realizar pruebas de reconocimiento automático usando el Monkey_Cypress para identificar posibles errores que no fueron identificados mediante las pruebas manuales y las pruebas E2E en la aplicación móvil.
 
 ### 2.1.3. Objetivos App Web:
-* W1. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de la app web en un ambiente real.
-* W2. Realizar pruebas manuales para identificar posibles problemas de usabilidad y accesibilidad que pueden afrontar los médicos que usan la aplicación web.
-* W3. Realizar pruebas de reconocimiento automático usando el Monkey_Cypress para identificar posibles errores que no fueron identificados mediante las pruebas manuales y las pruebas E2E en la aplicación web.
+* W1. Definir y ejecutar pruebas unitarias usando el framework de pruebas de Jasmine (Pruebas de Angular) para cada componente desarrollado en la aplicación web.
+* W2. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de la app web en un ambiente real.
+* W3. Realizar pruebas manuales para identificar posibles problemas de usabilidad y accesibilidad que pueden afrontar los médicos que usan la aplicación web.
+* W4. Realizar pruebas de reconocimiento automático usando el Monkey_Cypress para identificar posibles errores que no fueron identificados mediante las pruebas manuales y las pruebas E2E en la aplicación web.
 
 ## 2.2. Duración de la iteración de pruebas: 27 Febrero 2023 - 19 Marzo 2023. 
 
@@ -62,7 +64,7 @@ DermoApp es un emprendimiento de base tecnológica que desea incursionar en el c
 ### 2.3.1. Recursos Humanos
 Para el desarrollo e implementación de la estrategia de pruebas se cuenta con los siguientes perfiles de testers:
 * Tester 1: Tiene experiencia en el diseño y ejecución de pruebas usando APIs de automatización para pruebas como playwright y cypress para la ejecución de pruebas de reconocimiento y generación de reportes.
-* Tester 2: Tiene experiencia en el diseño y ejecución de pruebas usando APIs de automatización para pruebas como playwright y cypress para la ejecución de pruebas de reconocimiento y generación de reportes.
+* Tester 2: Tiene experiencia en el diseño y ejecución de pruebas unitarias en Angular y Ionic/Angular usando el framework para pruebas de Jasmine.
 * Tester 3: Tiene experiencia en diseño y ejecución de pruebas unitarias en Python usando las librerías de pruebas unitarias Unittest.
 * Tester 4: Tiene experiencia en la instalación, configuración y ejecución de monkeys usando Monkey_Cypress para la realización de pruebas de reconocimiento automáticas.
 
@@ -74,10 +76,11 @@ El tiempo disponible de cada tester para pruebas es de 3h/semana.
 ## 2.4.	TNT (Técnicas, Niveles y Tipos) de pruebas:
 | **Técnica**                                   | **Nivel** | **Tipo**    | **Objetivo** |
 | --------------------------------------------- | --------- | ----------- | ------------ |
-| API Automatización Cypress                    | Sistema   | Funcionales | M1 W1       |
+| API Automatización Cypress                    | Sistema   | Funcionales | M2 W2       |
 | Libreria de Pruebas unitarias de Unittest     | Unidad    | Caja blanca | B1           |
-| Pruebas Manuales                              | Sistema   | Funcionales | M2 W2       |
-| Pruebas de reconocimiento con Monkey\_Cypress | Sistema   | Caja negra  | M3 W3       |
+| Framework de Pruebas unitarias de Jasmine     | Unidad    | Caja blanca | M1 W1        |
+| Pruebas Manuales                              | Sistema   | Funcionales | M3 W3       |
+| Pruebas de reconocimiento con Monkey\_Cypress | Sistema   | Caja negra  | M4 W4       |
 | Pruebas de carga                              | Sistema   | Funcionales | B2           |
 
 ## 2.5.	Distribución de Esfuerzo
