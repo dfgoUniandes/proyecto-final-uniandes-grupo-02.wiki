@@ -28,5 +28,6 @@
 
 > ## Visión Arquitectura
 * [Visión de arquitectura](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Visión-de-arquitectura)
+* [Definición de frameworks y ambientes](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Definici%C3%B3n-de-frameworks-y-ambientes)
 
 # Etapa desarrollo
