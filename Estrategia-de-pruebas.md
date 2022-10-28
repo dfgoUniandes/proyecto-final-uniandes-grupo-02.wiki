@@ -102,7 +102,14 @@ El tiempo disponible de cada tester para pruebas es de 3h/semana.
 * Creación de las pruebas de carga basado en los casos de prueba definidos.
 * Ejecución de pruebas de carga y verificación de los resultados de las mismas.
 
-#### **M1. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de la app móvil en un ambiente real.**
+#### **M1. Definir y ejecutar pruebas unitarias usando el framework de pruebas de Jasmine (Pruebas de Ionic/Angular) para cada componente desarrollado en la aplicación móvil**
+* Definir los casos de pruebas que se aplicaran sobre el componente o servicio desarrollado.
+* Creación del archivo Spec de pruebas para el componente o servicio desarrollado.
+* Configuración del archivo Spec de pruebas para lograr instanciar correctamente el componente o servicio de pruebas.
+* Implementación del caso de pruebas dentro del archivo Spec de pruebas de acuerdo a la definición de casos realizada previamente.
+* Ejecución y verificación de los resultados de las pruebas.
+
+#### **M2. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de la app móvil en un ambiente real.**
 * Preparación y configuración de la herramienta Cypress.
 * Verificación de código para pruebas E2E en la herramienta Cypress.
 * Ejecución de pruebas E2E en la herramienta Cypress.
@@ -110,12 +117,12 @@ El tiempo disponible de cada tester para pruebas es de 3h/semana.
 * Corrección de código, si es necesario por pruebas fallidas en la herramienta Cypress.
 * Validación de la generación de reportes y tomas de screenshots en la herramienta Cypress.
 
-#### **M2. Realizar pruebas manuales para identificar posibles problemas de usabilidad y accesibilidad que pueden afrontar los pacientes que usan la App móvil.**
+#### **M3. Realizar pruebas manuales para identificar posibles problemas de usabilidad y accesibilidad que pueden afrontar los pacientes que usan la App móvil.**
 * Realizar el inventario de pruebas manuales basado en las funcionalidades desarrolladas para la aplicación móvil
 * Ejecutar las pruebas definidas en el inventario de pruebas.
 * Documentar los resultados de cada prueba en el documento de inventario de pruebas
 
-#### **M3. Realizar pruebas de reconocimiento automático usando el Monkey_Cypress para identificar posibles errores que no fueron identificados mediante las pruebas manuales y las pruebas E2E en la aplicación móvil.**
+#### **M4. Realizar pruebas de reconocimiento automático usando el Monkey_Cypress para identificar posibles errores que no fueron identificados mediante las pruebas manuales y las pruebas E2E en la aplicación móvil.**
 * Preparación y configuración de la herramienta Cypress.
 * Verificación de código para pruebas de reconocimiento usando el Monkey en la herramienta Cypress.
 * Ejecución de pruebas de reconocimiento Monkey en la herramienta Cypress.
@@ -123,7 +130,14 @@ El tiempo disponible de cada tester para pruebas es de 3h/semana.
 * Corrección de código, si es necesario por pruebas fallidas generadas por los Monkey.
 * Validación de la generación de reportes en las pruebas Monkey.
 
-#### **W1. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de la app web en un ambiente real.**
+#### **W1. Definir y ejecutar pruebas unitarias usando el framework de pruebas de Jasmine (Pruebas de Angular) para cada componente desarrollado en la aplicación web.**
+* Definir los casos de pruebas que se aplicaran sobre el componente o servicio desarrollado.
+* Creación del archivo Spec de pruebas para el componente o servicio desarrollado.
+* Configuración del archivo Spec de pruebas para lograr instanciar correctamente el componente o servicio de pruebas.
+* Implementación del caso de pruebas dentro del archivo Spec de pruebas de acuerdo a la definición de casos realizada previamente.
+* Ejecución y verificación de los resultados de las pruebas.
+
+#### **W2. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de la app web en un ambiente real.**
 * Preparación y configuración de la herramienta Cypress.
 * Verificación de código para pruebas E2E en la herramienta Cypress.
 * Ejecución de pruebas E2E en la herramienta Cypress.
@@ -131,12 +145,12 @@ El tiempo disponible de cada tester para pruebas es de 3h/semana.
 * Corrección de código, si es necesario por pruebas fallidas en la herramienta Cypress.
 * Validación de la generación de reportes y tomas de screenshots en la herramienta Cypress.
 
-#### **W2. Realizar pruebas manuales para identificar posibles problemas de usabilidad y accesibilidad que pueden afrontar los médicos que usan la aplicación web.**
+#### **W3. Realizar pruebas manuales para identificar posibles problemas de usabilidad y accesibilidad que pueden afrontar los médicos que usan la aplicación web.**
 * Realizar el inventario de pruebas manuales basado en las funcionalidades desarrolladas para la aplicación móvil
 * Ejecutar las pruebas definidas en el inventario de pruebas.
 * Documentar los resultados de cada prueba en el documento de inventario de pruebas
 
-#### **W3. Realizar pruebas de reconocimiento automático usando el Monkey_Cypress para identificar posibles errores que no fueron identificados mediante las pruebas manuales y las pruebas E2E en la aplicación web.**
+#### **W4. Realizar pruebas de reconocimiento automático usando el Monkey_Cypress para identificar posibles errores que no fueron identificados mediante las pruebas manuales y las pruebas E2E en la aplicación web.**
 * Preparación y configuración de la herramienta Cypress.
 * Verificación de código para pruebas de reconocimiento usando el Monkey en la herramienta Cypress.
 * Ejecución de pruebas de reconocimiento Monkey en la herramienta Cypress.
