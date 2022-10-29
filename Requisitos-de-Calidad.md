@@ -105,7 +105,7 @@
 | Artefacto        | Sistema                                           |
 | Ambiente         | Operación normal                                  |
 | Respuesta        | Acceso e interacción correcta con la aplicación. |
-| Medida respuesta | El sistema deberá tener la capacidad de registrar aproximadamente 1500 pacientes en un tiempo de 3 años. |
+| Medida respuesta | El sistema deberá tener la capacidad de registrar aproximadamente 3600 pacientes en un tiempo de 3 años. |
 
 ### Latencia
 
