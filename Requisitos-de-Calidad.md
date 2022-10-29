@@ -42,7 +42,7 @@
 | ID               | EC3                                               |
 | Version          | 2                                                 |
 | Fuente           | Usuario del sistema                               |
-| Estimulo         | Interactuar con el sistema web o aplicación móvil       |
+| Estimulo         | Consultar información a través del sistema web o aplicación móvil       |
 | Artefacto        | Sistema                                           |
 | Ambiente         | Operación normal                                  |
 | Respuesta        | Acceso correcto de la información que se ingresa desde otro punto del sistema en otra empresa adquirida.|
