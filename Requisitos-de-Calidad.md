@@ -17,7 +17,7 @@
 | Característica   | Descripción | 
 | ---------------- | ------------------------------------------------- |
 | ID               | EC1                                               |
-| Version          | 1                                                 |
+| Version          | 2                                                 |
 | Fuente           | Usuario del sistema                               |
 | Estimulo         | Interactuar con el sistema web       |
 | Artefacto        | Sistema                                           |
@@ -40,7 +40,7 @@
 | Característica   | Descripción | 
 | ---------------- | ------------------------------------------------- |
 | ID               | EC3                                               |
-| Version          | 1                                                 |
+| Version          | 2                                                 |
 | Fuente           | Usuario del sistema                               |
 | Estimulo         | Interactuar con el sistema web o aplicación móvil       |
 | Artefacto        | Sistema                                           |
@@ -63,7 +63,7 @@
 | Característica   | Descripción | 
 | ---------------- | ------------------------------------------------- |
 | ID               | EC5                                               |
-| Version          | 1                                                 |
+| Version          | 2                                                 |
 | Fuente           | Usuario del sistema                               |
 | Estimulo         | Ingresar al sistema para consultar información clínica.|
 | Artefacto        | Sistema                                           |
