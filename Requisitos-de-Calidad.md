@@ -68,8 +68,8 @@
 | Estimulo         | Ingresar al sistema para consultar información clínica.|
 | Artefacto        | Sistema                                           |
 | Ambiente         | Operación normal                                  |
-| Respuesta        | Garantizar que la información no pueda ser adulterada y/o modificada. |
-| Medida respuesta | La información no es modificada y/o adulterada. |
+| Respuesta        | Garantizar que la información sea protegida e inalterada. |
+| Medida respuesta | La información esta protegida e inalterada. |
 
 | Característica   | Descripción | 
 | ---------------- | ------------------------------------------------- |
@@ -80,7 +80,7 @@
 | Artefacto        | Sistema                                           |
 | Ambiente         | Operación normal                                  |
 | Respuesta        | Garantizar la confidencialidad de la información de los pacientes. |
-| Medida respuesta | La información es confidencial y no permitir la divulgación no autorizada de la misma |
+| Medida respuesta | La información es confidencial y reservada al menos que se tenga autorización para hacerlo. |
 
 
 ### Escalabilidad
