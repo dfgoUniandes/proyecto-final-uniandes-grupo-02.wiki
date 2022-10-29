@@ -80,7 +80,7 @@
 | Artefacto        | Sistema                                           |
 | Ambiente         | Operación normal                                  |
 | Respuesta        | Garantizar la confidencialidad de la información de los pacientes. |
-| Medida respuesta | La información es confidencial y reservada al menos que se tenga autorización para hacerlo. |
+| Medida respuesta | La información es confidencial y reservada al menos que se tenga autorización para divulgarla. |
 
 
 ### Escalabilidad
