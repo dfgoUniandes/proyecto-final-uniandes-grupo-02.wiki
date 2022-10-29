@@ -7,7 +7,7 @@
 | **Interoperabilidad**   | El sistema debe poder interactuar con diferentes servicios de Ontologías y modelos analíticos sin cambios en el software, solo mediante cambios en la configuración                                                                                      |
 | **Disponibilidad**      | El sistema debe estar disponible 7x24x365.    |
 | **Seguridad**           | El sistema debe garantizar que todos los datos enviados y almacenados no sean adulterados o modificados. El sistema debe garantizar la confidencialidad de la información de los pacientes y no permitir la divulgación no autorizada de los mismos |
-| **Escalabilidad** ||
+| **Escalabilidad** | Se espera que el sistema pueda iniciar operación con 1000 pacientes, y crezca en 10% mensual durante los siguientes 3 años |
 | **Latencia** ||
 
 ***
@@ -84,5 +84,27 @@
 
 
 ### Escalabilidad
+
+| Característica   | Descripción | 
+| ---------------- | ------------------------------------------------- |
+| ID               | EC7                                               |
+| Version          | 1                                                 |
+| Fuente           | Usuario del sistema                               |
+| Estimulo         | Ingresar al sistema para registrar información clínica.|
+| Artefacto        | Sistema                                           |
+| Ambiente         | Operación normal                                  |
+| Respuesta        | Acceso e interacción correcta con la aplicación. |
+| Medida respuesta | El sistema deberá tener la capacidad de registrar 1000 pacientes inicialmente. |
+
+| Característica   | Descripción | 
+| ---------------- | ------------------------------------------------- |
+| ID               | EC8                                               |
+| Version          | 1                                                 |
+| Fuente           | Usuario del sistema                               |
+| Estimulo         | Ingresar al sistema para registrar información clínica.|
+| Artefacto        | Sistema                                           |
+| Ambiente         | Operación normal                                  |
+| Respuesta        | Acceso e interacción correcta con la aplicación. |
+| Medida respuesta | El sistema deberá tener la capacidad de registrar aproximadamente 1500 pacientes en un tiempo de 3 años. |
 
 ### Latencia
