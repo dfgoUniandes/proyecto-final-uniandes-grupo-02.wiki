@@ -108,3 +108,26 @@
 | Medida respuesta | El sistema deberá tener la capacidad de registrar aproximadamente 1500 pacientes en un tiempo de 3 años. |
 
 ### Latencia
+
+| Característica   | Descripción | 
+| ---------------- | ------------------------------------------------- |
+| ID               | EC9                                              |
+| Versión          | 1                                                 |
+| Fuente           | Paciente				                           |
+| Estimulo         | Al solicitar el diagnostico automático de una consulta |
+| Artefacto        | Sistema                                           |
+| Ambiente         | Operación normal                                  |
+| Respuesta        | Recibir el diagnóstico del servicio de ontología |
+| Medida respuesta | Esto debe suceder en menos de 4 segundos |
+
+
+| Característica   | Descripción | 
+| ---------------- | ------------------------------------------------- |
+| ID               | EC10                                               |
+| Versión          | 1                                                 |
+| Fuente           | Paciente				                           |
+| Estimulo         | Al solicitar el diagnostico automático de una consulta |
+| Artefacto        | Sistema                                           |
+| Ambiente         | Bajo condiciones de alta demanda de consultas médicas                                 |
+| Respuesta        | Recibir una notificación de demora, y posteriormente recibir el diagnóstico del servicio de ontología |
+| Medida respuesta | Esto debe suceder en menos de 1 minuto |
