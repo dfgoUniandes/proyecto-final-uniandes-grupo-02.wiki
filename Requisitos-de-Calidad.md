@@ -23,31 +23,65 @@
 | Artefacto        | Sistema                                           |
 | Ambiente         | Operación normal                                  |
 | Respuesta        | Acceso e interacción correcta con la aplicación.  |
-| Medida respuesta | El sistema deberá responder el 100% de las veces. |
+| Medida respuesta | La aplicación deberá responder el 100% de las veces. |
 
-### Interoperabilidad
 | Característica   | Descripción | 
 | ---------------- | ------------------------------------------------- |
 | ID               | EC2                                               |
 | Version          | 1                                                 |
 | Fuente           | Usuario del sistema                               |
-| Estimulo         | Interactuar con el sistema web o app móvil        |
+| Estimulo         | Interactuar con el app móvil        |
 | Artefacto        | Sistema                                           |
 | Ambiente         | Operación normal                                  |
-| Respuesta        | Acceso correcto de la información que se ingresa desde otro punto del sistema en otra empresa adquirida.|
-| Medida respuesta | Acceso correcto al 100% de la información ingresada desde otro punto del sistema en otra empresa o sede.|
+| Respuesta        | Acceso e interacción correcta con la aplicación.  |
+| Medida respuesta | La aplicación deberá responder el 100% de las veces. |
 
-### Seguridad
+### Interoperabilidad
 | Característica   | Descripción | 
 | ---------------- | ------------------------------------------------- |
 | ID               | EC3                                               |
 | Version          | 1                                                 |
 | Fuente           | Usuario del sistema                               |
+| Estimulo         | Interactuar con el sistema web o aplicación móvil       |
+| Artefacto        | Sistema                                           |
+| Ambiente         | Operación normal                                  |
+| Respuesta        | Acceso correcto de la información que se ingresa desde otro punto del sistema en otra empresa adquirida.|
+| Medida respuesta | Acceso correcto al 100% de la información ingresada desde otro punto del sistema en otra empresa o sede.|
+
+| Característica   | Descripción | 
+| ---------------- | ------------------------------------------------- |
+| ID               | EC4                                               |
+| Version          | 1                                                 |
+| Fuente           | Usuario del sistema                               |
+| Estimulo         | Interactuar con diferentes servicios de Ontologías y modelos analíticos           |
+| Artefacto        | Sistema                                           |
+| Ambiente         | Operación normal                                  |
+| Respuesta        | Interacción correcta con sistemas externos|
+| Medida respuesta | Esto debe suceder sin cambios en el software|
+
+### Seguridad
+| Característica   | Descripción | 
+| ---------------- | ------------------------------------------------- |
+| ID               | EC5                                               |
+| Version          | 1                                                 |
+| Fuente           | Usuario del sistema                               |
 | Estimulo         | Ingresar al sistema para consultar información clínica.|
 | Artefacto        | Sistema                                           |
 | Ambiente         | Operación normal                                  |
-| Respuesta        | Garantizar que la información no pueda ser adulterada y/o modificada, así mismo garantizar la confidencialidad de la información de los pacientes y no permitir la divulgación no autorizada de los mismos. |
-| Medida respuesta | La información no puede ser modificada, debe ser confidencial y no puede ser compartida sin autorización. |
+| Respuesta        | Garantizar que la información no pueda ser adulterada y/o modificada. |
+| Medida respuesta | La información no es modificada y/o adulterada. |
+
+| Característica   | Descripción | 
+| ---------------- | ------------------------------------------------- |
+| ID               | EC6                                               |
+| Version          | 1                                                 |
+| Fuente           | Usuario del sistema                               |
+| Estimulo         | Ingresar al sistema para consultar información clínica.|
+| Artefacto        | Sistema                                           |
+| Ambiente         | Operación normal                                  |
+| Respuesta        | Garantizar la confidencialidad de la información de los pacientes. |
+| Medida respuesta | La información es confidencial y no permitir la divulgación no autorizada de la misma |
+
 
 ### Escalabilidad
 
