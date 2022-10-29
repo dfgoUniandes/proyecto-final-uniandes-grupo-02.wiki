@@ -19,7 +19,7 @@
 | ID               | EC1                                               |
 | Version          | 1                                                 |
 | Fuente           | Usuario del sistema                               |
-| Estimulo         | Interactuar con el sistema web o app móvil        |
+| Estimulo         | Interactuar con el sistema web       |
 | Artefacto        | Sistema                                           |
 | Ambiente         | Operación normal                                  |
 | Respuesta        | Acceso e interacción correcta con la aplicación.  |
