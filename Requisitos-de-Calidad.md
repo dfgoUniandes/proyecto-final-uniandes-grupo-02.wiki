@@ -14,7 +14,7 @@
 
 ## Especificaciones de escenarios de calidad.
 ### Disponibilidad
-| Caracteristica   | Descripción | 
+| Característica   | Descripción | 
 | ---------------- | ------------------------------------------------- |
 | ID               | EC1                                               |
 | Version          | 1                                                 |
@@ -26,7 +26,7 @@
 | Medida respuesta | El sistema deberá responder el 100% de las veces. |
 
 ### Interoperabilidad
-| Caracteristica   | Descripción | 
+| Característica   | Descripción | 
 | ---------------- | ------------------------------------------------- |
 | ID               | EC2                                               |
 | Version          | 1                                                 |
@@ -38,7 +38,7 @@
 | Medida respuesta | Acceso correcto al 100% de la información ingresada desde otro punto del sistema en otra empresa o sede.|
 
 ### Seguridad
-| Caracteristica   | Descripción | 
+| Característica   | Descripción | 
 | ---------------- | ------------------------------------------------- |
 | ID               | EC3                                               |
 | Version          | 1                                                 |
