@@ -62,5 +62,30 @@ Se puede usar con los frameworks frontend más populares, como Angular, React y 
 
 ![image](https://user-images.githubusercontent.com/78925077/198857434-6e06fd97-f40e-4d81-a8a9-7ce504b2122d.png)
 
+## Backend.
+
+Para el proyecto se seleccionara Flask para desarrollar el backend.
+
+Flask es un “micro” Framework escrito en Python y concebido para facilitar el desarrollo de Aplicaciones Web bajo el patrón MVC.
+
+¿Por qué usar Flask?
+* Flask es un “micro” Framework: Para desarrollar una App básica o que se quiera desarrollar de una forma ágil y rápida Flask puede ser muy conveniente, para determinadas aplicaciones no se necesitan muchas extensiones y es suficiente.
+* Incluye un servidor web de desarrollo: No se necesita una infraestructura con un servidor web para probar las aplicaciones sino de una manera sencilla se puede correr un servidor web para ir viendo los resultados que se van obteniendo.
+* Tiene un depurador y soporte integrado para pruebas unitarias: Si tenemos algún error en el código que se está construyendo se puede depurar ese error y se puede ver los valores de las variables. Además está la posibilidad de integrar pruebas unitarias.
+* Es compatible con Python3.
+* Es compatible con wsgi: Wsig es un protocolo que utiliza los servidores web para servir las páginas web escritas en Python.
+* Buen manejo de rutas: Cuando se trabaja con Apps Web hechas en Python se tiene el controlador que recibe todas las peticiones que hacen los clientes y se tienen que determinar que ruta está accediendo el cliente para ejecutar el código necesario.
+* Soporta de manera nativa el uso de cookies seguras.
+* Se pueden usar sesiones.
+* Flask no tiene ORMs: Pero se puede usar una extensión.
+* Sirve para construir servicios web (como APIs REST) o aplicaciones de contenido estático.
+* Flask es Open Source y está amparado bajo una licencia BSD.
+* Buena documentación, código de GitHub y lista de correos.
+
 ## Ambiente cloud para backend.
 
+Para el proyecto se seleccionara AWS para el despliegue del proyecto.
+
+Amazon Web Services (AWS) es la plataforma en la nube más adoptada y completa en el mundo, que ofrece más de 200 servicios integrales de centros de datos a nivel global. 
+
+AWS cuenta con una cantidad de servicios y de características incluidas en ellos que supera la de cualquier otro proveedor de la nube, ofreciendo desde tecnologías de infraestructura como cómputo, almacenamiento y bases de datos hasta tecnologías emergentes como aprendizaje automático e inteligencia artificial, lagos de datos y análisis e internet de las cosas. Esto hace que llevar las aplicaciones existentes a la nube sea más rápido, fácil y rentable y permite crear casi cualquier cosa que se pueda imaginar.
