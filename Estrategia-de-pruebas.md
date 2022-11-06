@@ -134,6 +134,7 @@ El tiempo disponible de cada tester para pruebas es de 3h/semana.
 
 #### **M5. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de internacionalización en la aplicación móvil.**
 * Preparación y configuración de la herramienta Cypress.
+* Definición de la prueba E2E orientada a las funcionalidades de internacionalización.
 * Verificación de código para pruebas E2E en la herramienta Cypress.
 * Ejecución de pruebas E2E en la herramienta Cypress.
 * Análisis de resultados de pruebas E2E en la herramienta Cypress.
@@ -167,6 +168,15 @@ El tiempo disponible de cada tester para pruebas es de 3h/semana.
 * Análisis de resultados de pruebas en Monkey en la herramienta Cypress.
 * Corrección de código, si es necesario por pruebas fallidas generadas por los Monkey.
 * Validación de la generación de reportes en las pruebas Monkey.
+
+#### **W5. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de internacionalización en la aplicación web.**
+* Preparación y configuración de la herramienta Cypress.
+* Definición de la prueba E2E orientada a las funcionalidades de internacionalización.
+* Verificación de código para pruebas E2E en la herramienta Cypress.
+* Ejecución de pruebas E2E en la herramienta Cypress.
+* Análisis de resultados de pruebas E2E en la herramienta Cypress.
+* Corrección de código, si es necesario por pruebas fallidas en la herramienta Cypress.
+* Validación de la generación de reportes y tomas de screenshots en la herramienta Cypress.
 
 ### 2.5.2 Distribución de esfuerzo - estrategia final
 
