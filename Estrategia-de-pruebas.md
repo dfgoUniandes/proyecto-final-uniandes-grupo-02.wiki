@@ -1,7 +1,7 @@
 # Estrategia de pruebas
 # 1. Sistema bajo pruebas
 ### 1.1. Nombre Sistema: Dermo App
-### 1.2. Versión: 1.0.1
+### 1.2. Versión: 1.0.2
 ## 1.3. Descripción 
 DermoApp es un emprendimiento de base tecnológica que desea incursionar en el campo de la telemedicina, particularmente en el campo de la tele-dermatología. Donde sirva de puente entre paciente y especialista, encontrar especialistas cercanos a la zona de vivienda y seguimiento remoto a problemas dermatológicos. Es importante anotar que un tipo de pacientes al que está dirigida la aplicación habita en zonas geográficamente distantes, donde un dermatólogo es difícil o imposible de conseguir.
 
@@ -50,12 +50,14 @@ DermoApp es un emprendimiento de base tecnológica que desea incursionar en el c
 * M2. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de la app móvil en un ambiente real.
 * M3. Realizar pruebas manuales para identificar posibles problemas de usabilidad y accesibilidad que pueden afrontar los pacientes que usan la App móvil.
 * M4. Realizar pruebas de reconocimiento automático usando el Monkey_Cypress para identificar posibles errores que no fueron identificados mediante las pruebas manuales y las pruebas E2E en la aplicación móvil.
+* M5. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de internacionalización en la aplicación movil
 
 ### 2.1.3. Objetivos App Web:
 * W1. Definir y ejecutar pruebas unitarias usando el framework de pruebas de Jasmine (Pruebas de Angular) para cada componente desarrollado en la aplicación web.
 * W2. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de la app web en un ambiente real.
 * W3. Realizar pruebas manuales para identificar posibles problemas de usabilidad y accesibilidad que pueden afrontar los médicos que usan la aplicación web.
 * W4. Realizar pruebas de reconocimiento automático usando el Monkey_Cypress para identificar posibles errores que no fueron identificados mediante las pruebas manuales y las pruebas E2E en la aplicación web.
+* W5. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de internacionalización en la aplicación web
 
 ## 2.2. Duración de la iteración de pruebas: 27 Febrero 2023 - 19 Marzo 2023. 
 
@@ -76,8 +78,8 @@ El tiempo disponible de cada tester para pruebas es de 3h/semana.
 ## 2.4.	TNT (Técnicas, Niveles y Tipos) de pruebas:
 | **Técnica**                                   | **Nivel** | **Tipo**    | **Objetivo** |
 | --------------------------------------------- | --------- | ----------- | ------------ |
-| API Automatización Cypress                    | Sistema   | Funcionales | M2 W2       |
-| Libreria de Pruebas unitarias de Unittest     | Unidad    | Caja blanca | B1           |
+| API Automatización Cypress                    | Sistema   | Funcionales | M2 M5 W2 W5  |
+| Librería de Pruebas unitarias de Unittest     | Unidad    | Caja blanca | B1           |
 | Framework de Pruebas unitarias de Jasmine     | Unidad    | Caja blanca | M1 W1        |
 | Pruebas Manuales                              | Sistema   | Funcionales | M3 W3       |
 | Pruebas de reconocimiento con Monkey\_Cypress | Sistema   | Caja negra  | M4 W4       |
@@ -129,6 +131,14 @@ El tiempo disponible de cada tester para pruebas es de 3h/semana.
 * Análisis de resultados de pruebas en Monkey en la herramienta Cypress.
 * Corrección de código, si es necesario por pruebas fallidas generadas por los Monkey.
 * Validación de la generación de reportes en las pruebas Monkey.
+
+#### **M5. Diseñar y ejecutar pruebas E2E usando Cypress para validar las funcionalidades de internacionalización en la aplicación móvil.**
+* Preparación y configuración de la herramienta Cypress.
+* Verificación de código para pruebas E2E en la herramienta Cypress.
+* Ejecución de pruebas E2E en la herramienta Cypress.
+* Análisis de resultados de pruebas E2E en la herramienta Cypress.
+* Corrección de código, si es necesario por pruebas fallidas en la herramienta Cypress.
+* Validación de la generación de reportes y tomas de screenshots en la herramienta Cypress.
 
 #### **W1. Definir y ejecutar pruebas unitarias usando el framework de pruebas de Jasmine (Pruebas de Angular) para cada componente desarrollado en la aplicación web.**
 * Definir los casos de pruebas que se aplicaran sobre el componente o servicio desarrollado.
