@@ -63,24 +63,24 @@
 | Característica   | Descripción | 
 | ---------------- | ------------------------------------------------- |
 | ID               | EC5                                               |
-| Version          | 2                                                 |
+| Version          | 3                                                 |
 | Fuente           | Usuario del sistema                               |
 | Estimulo         | Ingresar al sistema para consultar información clínica.|
 | Artefacto        | Sistema                                           |
 | Ambiente         | Operación normal                                  |
 | Respuesta        | Garantizar que la información sea protegida e inalterada. |
-| Medida respuesta | La información esta protegida e inalterada. |
+| Medida respuesta | La información esta protegida e inalterada esto debe suceder el 100% de las veces. |
 
 | Característica   | Descripción | 
 | ---------------- | ------------------------------------------------- |
 | ID               | EC6                                               |
-| Version          | 1                                                 |
+| Version          | 2                                                 |
 | Fuente           | Usuario del sistema                               |
 | Estimulo         | Ingresar al sistema para consultar información clínica.|
 | Artefacto        | Sistema                                           |
 | Ambiente         | Operación normal                                  |
 | Respuesta        | Garantizar la confidencialidad de la información de los pacientes. |
-| Medida respuesta | La información es confidencial y reservada al menos que se tenga autorización para divulgarla. |
+| Medida respuesta | La información es confidencial y reservada al menos que se tenga autorización para divulgarla esto debe suceder el 100% de las veces. |
 
 
 ### Escalabilidad
