@@ -33,7 +33,7 @@
 * [Experimentos de arquitectura](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Experimentos-de-Arquitectura)
 
 > ## Mockups
-* [Mock-up Componente Web]()
+* [Mock-up Componente Web](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Mockup-Web)
 * [Mock-up Aplicación Movil](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Mockup-Movil)
 
 # Etapa desarrollo
