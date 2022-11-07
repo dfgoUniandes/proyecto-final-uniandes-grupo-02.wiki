@@ -42,6 +42,6 @@
 ## Vista Información
 | Proyecto    | Elaboración | ID      | Version  | Modelo | Vista    |
 | ----------- | -------- | ------- | ------ | ------ | ----------- |
-| DermoApp  | Grupo 02 | DA-002 | 1.0    |  Información| Componentes |
+| DermoApp  | Grupo 02 | DA-003 | 1.0    |  Información| Componentes |
 
 ![Modelos DermoApp - Vistas-Información drawio](https://user-images.githubusercontent.com/78925077/200213878-929b0f8d-74ff-4297-942a-1f05d49d39c2.png)
