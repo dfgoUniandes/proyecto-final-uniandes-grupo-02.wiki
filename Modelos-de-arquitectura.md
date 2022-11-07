@@ -1,10 +1,10 @@
 # Modelos de arquitectura
 
-## Vista Funcional
+## Vista Funcional.
 
-| Proyecto    | DermoApp | ID      | DA-001 | Modelo | Funcional   |
+| Proyecto    | Elaboración | ID      | Version  | Modelo | Vista    |
 | ----------- | -------- | ------- | ------ | ------ | ----------- |
-| Elaboración | Grupo 02 | Version | 1.0    | Vista  | Componentes |
+| DermoApp  | Grupo 02 | DA-001 | 1.0    |  Funcional  | Componentes |
 
 ![Modelos DermoApp - Vistas of Funcional Horizontal drawio](https://user-images.githubusercontent.com/78925077/200206334-11e86db5-d38c-41c2-9929-e1e6a6c8560c.png)
 
