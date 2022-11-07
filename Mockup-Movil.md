@@ -10,6 +10,9 @@
 
 ## Perfil dermatologico
 
+### Paso 1: 
 ![PerfilDematologicoPaso1](https://user-images.githubusercontent.com/78925077/200218601-0ec972d0-f894-4fd0-babc-bdf1c6aaae23.png)
+### Paso 2: 
 ![PerfilDematologicoPaso2](https://user-images.githubusercontent.com/78925077/200218603-63845e8b-2c20-46b2-b179-07356013b6c3.png)
+### Paso 3: 
 ![PerfilDematologicoPaso3](https://user-images.githubusercontent.com/78925077/200218607-68b7856d-1580-4357-af92-8c5a0dfb8670.png)
