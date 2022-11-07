@@ -34,6 +34,6 @@
 
 > ## Mockups
 * [Mock-up Componente Web]()
-* [Mock-up Aplicación Movil]()
+* [Mock-up Aplicación Movil](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Mockup-Movil)
 
 # Etapa desarrollo
