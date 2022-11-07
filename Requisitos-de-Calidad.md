@@ -93,8 +93,8 @@
 | Estimulo         | Ingresar al sistema para registrar información clínica.|
 | Artefacto        | Sistema                                           |
 | Ambiente         | Operación normal                                  |
-| Respuesta        | Acceso e interacción correcta con la aplicación. |
-| Medida respuesta | El sistema deberá tener la capacidad de registrar 1000 pacientes inicialmente. |
+| Respuesta        | Soportar exitosamente el incremento de usuarios. |
+| Medida respuesta | El funcionamiento de la aplicación no se degrada ni se ralentiza el tiempo de respuesta, debe suceder en menos de 4 segundos. |
 
 | Característica   | Descripción | 
 | ---------------- | ------------------------------------------------- |
@@ -104,8 +104,8 @@
 | Estimulo         | Ingresar al sistema para registrar información clínica.|
 | Artefacto        | Sistema                                           |
 | Ambiente         | Operación normal                                  |
-| Respuesta        | Acceso e interacción correcta con la aplicación. |
-| Medida respuesta | El sistema deberá tener la capacidad de registrar aproximadamente 3600 pacientes en un tiempo de 3 años. |
+| Respuesta        | El sistema deberá tener la capacidad de incrementar aproximadamente 3600 pacientes en un tiempo de 3 años. |
+| Medida respuesta | El funcionamiento de la aplicación no se degrada ni se ralentiza el tiempo de respuesta, debe suceder en menos de 4 segundos. |
 
 ### Latencia
 
