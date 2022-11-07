@@ -32,14 +32,15 @@
 ### Tácticas de arquitectura utilizadas para favorecer la disponibilidad.
 
 * Arquitectura por Microservicios.
-* Detección de fallas:  Monitor.
+* Detección de fallas: Monitor Ping-Echo.
 * Ocultar fallas: Cola de Mensajes.
 
 ### Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo para favorecer la disponibilidad.
 
 * Arquitectura por microservicios: Al tener esta arquitectura se favorece la disponibilidad al poder continuar con un sistema operable aun cuando uno o varios microservicios no estén disponibles.
-* Monitor: Por medio del componente monitor se espera detectar cuando un microservicio este presentando fallas por medio de la táctica de ping - echo.
+* Monitor(PING-Echo): Se hace uso de esta táctica de disponibilidad de detección de fallas por la comunicación con los microservicios se establece a través de un API Gateway Service, que permite enmascarar las fallas que ocurran con alguna de los componentes monitoreando los llamados a los microservicios.​
 * Cola de mensajes: Por medio de este componente se espera poder ocultar las fallas de algún microservicio en caso de estar indisponible permitiendo que la cola se encargue de manejar los mensajes pendientes.
+* El despliegue de cada Microservicio es independiente favoreciendo la disponibilidad.
 
 ### Tácticas de arquitectura utilizadas para favorecer la Escalabilidad.
 
