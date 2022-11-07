@@ -6,7 +6,7 @@
 | ----------- | -------- | ------- | ------ | ------ | ----------- |
 | DermoApp  | Grupo 02 | DA-001 | 1.0    |  Funcional  | Componentes |
 
-![Modelos DermoApp - Vistas of Funcional Horizontal drawio](https://user-images.githubusercontent.com/78925077/200206334-11e86db5-d38c-41c2-9929-e1e6a6c8560c.png)
+![Modelos DermoApp - Vistas of Funcional Horizontal drawio](https://user-images.githubusercontent.com/78925077/200213707-c2eac599-a348-4d24-9bbf-2b0c83ce9df9.png)
 
 ### Tácticas de arquitectura utilizadas para favorecer la disponibilidad.
 
@@ -31,8 +31,17 @@
 <hr>
 
 ## Vista Despliegue
-![Modelos DermoApp - Vistas-Despliegue drawio](https://user-images.githubusercontent.com/78925077/200206350-7b8c194d-a193-4f1e-83fb-ca926a09237b.png)
+
+| Proyecto    | Elaboración | ID      | Version  | Modelo | Vista    |
+| ----------- | -------- | ------- | ------ | ------ | ----------- |
+| DermoApp  | Grupo 02 | DA-002 | 1.0    |  Despliegue| Componentes |
+
+![Modelos DermoApp - Vistas-Despliegue drawio](https://user-images.githubusercontent.com/78925077/200213757-70bdf1fe-7a02-4b8e-be30-fc0173d253c4.png)
 
 
 ## Vista Información
-![Modelos DermoApp - Vistas-Información drawio](https://user-images.githubusercontent.com/78925077/200206362-b724d74a-df0b-48e7-a0ce-f51dde2b2259.png)
+| Proyecto    | Elaboración | ID      | Version  | Modelo | Vista    |
+| ----------- | -------- | ------- | ------ | ------ | ----------- |
+| DermoApp  | Grupo 02 | DA-002 | 1.0    |  Información| Componentes |
+
+![Modelos DermoApp - Vistas-Información drawio](https://user-images.githubusercontent.com/78925077/200213878-929b0f8d-74ff-4297-942a-1f05d49d39c2.png)
