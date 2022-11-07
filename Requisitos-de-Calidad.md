@@ -13,6 +13,7 @@
 ***
 
 ## Especificaciones de escenarios de calidad.
+
 ### Disponibilidad
 | Característica   | Descripción | 
 | ---------------- | ------------------------------------------------- |
@@ -88,7 +89,7 @@
 | Característica   | Descripción | 
 | ---------------- | ------------------------------------------------- |
 | ID               | EC7                                               |
-| Version          | 1                                                 |
+| Version          | 2                                                 |
 | Fuente           | Usuario del sistema                               |
 | Estimulo         | Ingresar al sistema para registrar información clínica.|
 | Artefacto        | Sistema                                           |
@@ -99,7 +100,7 @@
 | Característica   | Descripción | 
 | ---------------- | ------------------------------------------------- |
 | ID               | EC8                                               |
-| Version          | 1                                                 |
+| Version          | 2                                                 |
 | Fuente           | Usuario del sistema                               |
 | Estimulo         | Ingresar al sistema para registrar información clínica.|
 | Artefacto        | Sistema                                           |
