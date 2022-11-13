@@ -6,7 +6,7 @@
 | ----------- | -------- | ------- | ------ | ------ | ----------- |
 | DermoApp  | Grupo 02 | DA-001 | 1.0    |  Funcional  | Componentes |
 
-![Modelos DermoApp - Vistas of Funcional Horizontal drawio](https://user-images.githubusercontent.com/78925077/200213707-c2eac599-a348-4d24-9bbf-2b0c83ce9df9.png)
+![Modelos DermoApp V2- Vistas-Funcional](https://user-images.githubusercontent.com/78925077/201550337-59a5bde2-c34c-4a01-9b0e-68bf392f6ebe.png)
 
 <hr>
 
@@ -26,6 +26,8 @@
 | DermoApp  | Grupo 02 | DA-003 | 1.0    |  Información| Componentes |
 
 ![Modelos DermoApp - Vistas-Información drawio](https://user-images.githubusercontent.com/78925077/200213878-929b0f8d-74ff-4297-942a-1f05d49d39c2.png)
+
+![Modelos DermoApp V2- Vistas-Diagrama de Clases](https://user-images.githubusercontent.com/78925077/201550348-221aa288-f6ed-4b49-a7b4-1b4d83684699.png)
 
 <hr>
 
