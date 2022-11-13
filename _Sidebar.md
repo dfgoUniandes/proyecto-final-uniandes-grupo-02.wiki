@@ -32,7 +32,7 @@
 * [Modelos de arquitectura](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Modelos-de-arquitectura)
 >> ## Experimentos de Arquitectura
 * [Experimento de arquitectura 1](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Experimentos-de-Arquitectura)
-* [Experimento de arquitectura 2]()
+* [Experimento de arquitectura 2](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Experimento-de-arquitectura-2)
 
 > ## Mockups
 * [Mock-up Componente Web](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Mockup-Web)
