@@ -23,10 +23,12 @@
 ## Vista Información
 | Proyecto    | Elaboración | ID      | Version  | Modelo | Vista    |
 | ----------- | -------- | ------- | ------ | ------ | ----------- |
-| DermoApp  | Grupo 02 | DA-003 | 1.0    |  Información| Componentes |
+| DermoApp  | Grupo 02 | DA-003 | 1.0    |  Información| Componentes y clases |
 
+### Componentes
 ![Modelos DermoApp - Vistas-Información drawio](https://user-images.githubusercontent.com/78925077/200213878-929b0f8d-74ff-4297-942a-1f05d49d39c2.png)
 
+### Clases
 ![Modelos DermoApp V2- Vistas-Diagrama de Clases](https://user-images.githubusercontent.com/78925077/201550348-221aa288-f6ed-4b49-a7b4-1b4d83684699.png)
 
 <hr>
