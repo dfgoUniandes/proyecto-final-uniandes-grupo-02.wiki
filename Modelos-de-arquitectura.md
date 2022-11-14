@@ -50,6 +50,14 @@
 
 * Arquitectura por Microservicios
 
+
 ### Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo para favorecer la Escalabilidad.
 
 * Microservicios: Facilidad para crear y desechar instancias de los mismos
+
+<hr>
+
+### Patrones de arquitectura utilizados
+* GOF - Patron Facade: Utilizamos el componente API Gateway como el único elemento de acceso. De manera que los componentes de la capa frontend no interactuan con ningún microservicio directamente. Esto permite enmascarar errores favoreciendo la disponibilidad del sistema.
+* GRASP - Patrón High Cohesive: El patrón de "Alta Cohesión" se ve reflejado en la distribución de microservicios. Cada uno de los microservicios tiene una responsabilidad definida.
+* SOLID - Patron SRP: El patron de "Responsabilidad Única" se refleja en los microservicios. Cada microservicio tiene una única responsabilidad. Este patron se asocia con el patron de "Alta Cohesión".
