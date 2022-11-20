@@ -25,6 +25,8 @@
 | ----------- | -------- | ------- | ------ | ------ | ----------- |
 | DermoApp  | Grupo 02 | DA-003 | 1.0    |  Información| Componentes y clases |
 
+Dentro del diagrama de componentes revisamos con se maneja el flujo de información. En el diagrama de clases se especifica que contiene la información que fluye. 
+
 ### Componentes
 ![Modelos DermoApp - Vistas-Información drawio](https://user-images.githubusercontent.com/78925077/200213878-929b0f8d-74ff-4297-942a-1f05d49d39c2.png)
 
