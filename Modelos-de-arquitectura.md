@@ -6,7 +6,7 @@
 | ----------- | -------- | ------- | ------ | ------ | ----------- |
 | DermoApp  | Grupo 02 | DA-001 | 1.0    |  Funcional  | Componentes |
 
-![Modelos DermoApp V2- Vistas-Funcional](https://user-images.githubusercontent.com/78925077/201550337-59a5bde2-c34c-4a01-9b0e-68bf392f6ebe.png)
+![Modelos DermoApp V3- Vistas-Funcional](https://user-images.githubusercontent.com/78925077/202931561-2a8efb3f-3892-41a8-9e5b-10bdd50bde0a.png)
 
 <hr>
 
