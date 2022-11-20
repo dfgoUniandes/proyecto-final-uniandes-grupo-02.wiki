@@ -48,13 +48,19 @@
 
 ### Tácticas de arquitectura utilizadas para favorecer la Escalabilidad.
 
-* Arquitectura por Microservicios
+* Estilo de arquitectura: Microservicios
 
 
-### Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo para favorecer la Escalabilidad.
+### Razonamiento sobre las principales decisiones de estilos arquitectura tomadas en este modelo para favorecer la Escalabilidad.
 
-* Microservicios: Facilidad para crear y desechar instancias de los mismos
+* Microservicios: Para nuestro caso vimos conveniente utilizar este estilo por las ventajas que tiene al implementarse que van acorde con los objetivos de la aplicación y nuestros ASRs.
 
+Ventajas por las cuáles decidimos utilizar microservicios: 
+
+* Son más fáciles de mantener y testear, puesto que son servicios pequeños que hacen una tarea específica pero lo hacen bien.
+* No están integrados en el sistema principal lo que hace que es microsercicio este poco acoplado, por tanto son más fáciles de desarrollar y desplegar. Pueden tener una escalabilidad independiente y se pueden aislar los fallos a un microservicio en concreto, en vez de una sección o funcionamiento de la aplicación, lo que facilita la mantenibilidad de la aplicación.
+* No son necesarios cambios radicales en la tecnología que se utiliza, sino que para cada servicio se puede utilizar la tecnología más adecuada, y aunque en nuestro caso solo vamos utilizar una tecnología de desarrollo para el backend esto favorece la interoperabilidad y la comunicación con otros sistemas.
+* Por parte del equipo de desarrollo es más fácil empezar a trabajar en algo en concreto ya que se puede ir a lo específico en vez de tener que entender todo el sistema para empezar a aportar, esto va muy de la mano con metodologías como Agile, devops, etc.
 <hr>
 
 ### Patrones de arquitectura utilizados
