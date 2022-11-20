@@ -30,6 +30,14 @@ Dispositivo Móvil, Servir como punto de entrada al sistema que por medio de un 
 ## Esfuerzo estimado
 40 horas
 
+### Distribución de esfuerzo
+|Integrante|Tareas a realizar|Esfuerzo estimado|
+|---|----|----|
+|Diego F. Garcia O|Realización de tareas relacionadas a la creación, integración e implementación de componente web.|10 Horas|
+|Jorge E. Pacheco R. |Revision de comportamiento funcional de la aplicación del componente web. |10 Horas|
+|Oscar E. Cortes Medina|Realización de tareas relacionadas a la creación, integración e implementación de componente movil|10 Horas|
+|Javier Elkin Rativa|Revision de comportamiento funcional de la aplicación del componente movil.|10 Horas|
+
 ## Hipótesis de diseño 1
 
 ### Punto de sensibilidad 
