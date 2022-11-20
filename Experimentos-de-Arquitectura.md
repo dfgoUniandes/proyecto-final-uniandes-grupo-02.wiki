@@ -27,6 +27,15 @@ Microservicios, al hacer uso de microservicios se busca favorecer la disponibili
 ## Esfuerzo estimado
 60 Horas
 
+|Integrante|Tareas a realizar|Esfuerzo estimado|
+|---|----|----|
+|Diego F. Garcia O|Realización de tareas relacionadas a la creación, integración e implementación de microservicio Sincronizador. Apoyo transversal.|15 Horas|
+|Jorge E. Pacheco R. |Realización de tareas relacionadas a la creación, integración e implementación de microservicio de instancia de registro de información. |15 Horas|
+|Oscar E. Cortes Medina|Realización de tareas relacionadas a la integración, ejecución e implementación API Gateway|15 Horas|
+|Javier Elkin Rativa|Realización de tareas relacionadas a la creación, integración e implementación de microservicio de instancia de verificación de táctica monitor.
+|15 Horas|
+
+
 ## Hipótesis de diseño
 
 ### Punto de sensibilidad 
