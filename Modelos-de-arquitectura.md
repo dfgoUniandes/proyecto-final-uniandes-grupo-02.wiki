@@ -16,7 +16,8 @@
 | ----------- | -------- | ------- | ------ | ------ | ----------- |
 | DermoApp  | Grupo 02 | DA-002 | 1.0    |  Despliegue| Componentes |
 
-![Modelos DermoApp - Vistas-Despliegue drawio](https://user-images.githubusercontent.com/78925077/200213757-70bdf1fe-7a02-4b8e-be30-fc0173d253c4.png)
+
+![Modelos DermoApp V2- Vistas-Despliegue drawio](https://user-images.githubusercontent.com/78661986/202956523-8d4f91bd-61fd-4600-8227-ded0180c66b9.png)
 
 <hr>
 
