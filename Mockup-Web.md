@@ -16,7 +16,7 @@
 ![image](https://user-images.githubusercontent.com/78925077/203896500-0f780b02-3b72-4f3d-adc8-2149a2c294e6.png)
 
 ## Diagnostico Medico
-![image](https://user-images.githubusercontent.com/78925077/203897566-e6becb13-bde3-45bf-82b7-8335b6d8e83e.png)
+![image](https://user-images.githubusercontent.com/78925077/203902540-60538490-dc6c-4aca-90f7-f9083ecf2081.png)
 
 ## Reporte Medico
 ![image](https://user-images.githubusercontent.com/78925077/203898675-0063d5e5-d267-4dfd-a4c6-3200b21ce51e.png)
