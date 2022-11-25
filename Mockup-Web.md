@@ -11,3 +11,6 @@
 
 ## Casos medicos en la plataforma
 ![image](https://user-images.githubusercontent.com/78925077/203896029-8bb47850-b389-421a-8061-53f9d0d22eca.png)
+
+## Agenda en la plataforma
+![image](https://user-images.githubusercontent.com/78925077/203896500-0f780b02-3b72-4f3d-adc8-2149a2c294e6.png)
