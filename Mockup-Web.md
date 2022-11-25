@@ -17,3 +17,7 @@
 
 ## Diagnostico Medico
 ![image](https://user-images.githubusercontent.com/78925077/203897566-e6becb13-bde3-45bf-82b7-8335b6d8e83e.png)
+
+## Reporte Medico
+![image](https://user-images.githubusercontent.com/78925077/203898675-0063d5e5-d267-4dfd-a4c6-3200b21ce51e.png)
+
