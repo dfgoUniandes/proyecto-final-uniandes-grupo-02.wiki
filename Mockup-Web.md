@@ -14,3 +14,6 @@
 
 ## Agenda en la plataforma
 ![image](https://user-images.githubusercontent.com/78925077/203896500-0f780b02-3b72-4f3d-adc8-2149a2c294e6.png)
+
+## Diagnostico Medico
+![image](https://user-images.githubusercontent.com/78925077/203897566-e6becb13-bde3-45bf-82b7-8335b6d8e83e.png)
