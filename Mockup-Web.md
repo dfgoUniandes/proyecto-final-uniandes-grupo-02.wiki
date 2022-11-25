@@ -6,3 +6,8 @@
 ## Registro de Médicos en la plataforma
 ![image](https://user-images.githubusercontent.com/78934628/200221405-5a417033-816c-4bd5-92b4-01f38f9a4dcc.png)
 
+## Historias Clinicas en la plataforma
+![image](https://user-images.githubusercontent.com/78925077/203895920-6b344db6-4541-4706-9bf7-fe1edc569887.png)
+
+## Casos medicos en la plataforma
+![image](https://user-images.githubusercontent.com/78925077/203896029-8bb47850-b389-421a-8061-53f9d0d22eca.png)
