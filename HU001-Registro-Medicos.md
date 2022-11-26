@@ -12,7 +12,7 @@
 |                         | \*  Al presionar "Iniciar Sesión" y en caso de que las credenciales de "Usuario" y "Contraseña" no sean correctas, la aplicación debe mostrar un mensaje de "Usuario y/o contraseña inválidos" |
 |                         | \*  Al presionar "Registrar Nuevo Medico" la aplicación debe dirigirse a la vista de registro de médicos |
 |                         | \*  La vista de registro de médicos debe tener los campos Nombre, Fecha de Nacimiento, Nacionalidad, Email, Password|
-|                         | \*  La vista de registro de médicos debe tener un campo para adjuntar la imagen de la licencia medica |
+|                         | \*  La vista de registro de médicos debe tener un campo para adjuntar la imagen o documento de la licencia medica |
 |                         | \*  Los campos Nombre, Email y Password deben ser alfanuméricos y aceptar máximo 50 caracteres |
 |                         | \*  El campo Fecha de Nacimiento debe tener el formato de fecha de acuerdo al idioma seleccionado, Ex: yyyy-mm-dd para Colombia y mm-dd-yyyy para USA |
 |                         | \*  El campo Nacionalidad debe seleccionarse a partir de una lista desplegable con el listado de países |
