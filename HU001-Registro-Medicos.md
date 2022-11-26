@@ -20,5 +20,7 @@
 |                         | \*  La vista de registro de médicos debe tener un botón de Registrar Medico |
 |                         | \*  Todos los campos de la vista de registro son Obligatorios, si al presionar el botón de "Registrar Medico" algún campo se encuentra vacío se debe mostrar un mensaje de que se requiere información en ese campo |
 |                         | \*  Si al presionar "Registrar Medico" toda la información se encuentra diligenciada correctamente, debe aparecer un mensaje de "Medico Registrado Correctamente", y luego de esto se la aplicación debe regresar a la vista de "Inicio de Sesión" |
-| Mockups                 |  |
+| Mockups                 | ![image](https://user-images.githubusercontent.com/78934628/204111878-3f1fd240-a928-4bb8-905f-6f5488be30d1.png) |
+| Mockups                 | ![image](https://user-images.githubusercontent.com/78934628/204111886-ac355a0d-633d-45c0-b8aa-871a16409628.png) |
+| Mockups                 | ![image](https://user-images.githubusercontent.com/78934628/204111893-ad2fdd8f-355d-49e5-b88b-202e8a151176.png) |
 | Autor | Elkin Rativa |
