@@ -1,6 +1,6 @@
 # 1. Dermo App
 
-## 1. Accesibilidad
+## Accesibilidad
 
 ### Perceptible:
 - Texto con alto constraste
@@ -20,11 +20,10 @@
 
 ![Screenshot 2022-11-25 at 9 43 35 PM](https://user-images.githubusercontent.com/78661986/204069416-4870607d-ea4b-4fa7-b58d-254e7247129c.png)
 
-## 2. Internacionalización
+## Internacionalización Y localización
 
-La aplicación maneja más de un idioma.
+La aplicación maneja más de un idioma según también el país.
 
-![Screenshot 2022-11-25 at 9 33 40 PM](https://user-images.githubusercontent.com/78661986/204069165-499680cf-4755-42ee-8a1d-ae95569807fa.png)
+![Screenshot 2022-11-26 at 11 03 20 AM](https://user-images.githubusercontent.com/78661986/204097852-cabb2a0e-8da0-4551-8255-37f24598d7e3.png)
 
-## 3. Localización
 
