@@ -41,9 +41,8 @@
 * [Mock-up Componente Web](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Mockup-Web)
 * [Mock-up Aplicación Movil](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Mockup-Movil)
 
-> ## Historias de Usuario
-* [Listado de Historias](Listado-Historias)
-
 > ## Prototipos Navegabilidad
 
 # Etapa desarrollo
+> ## Sprint 1
+* [Listado de Historias](Listado-Historias)
