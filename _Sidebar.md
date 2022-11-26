@@ -45,4 +45,4 @@
 
 # Etapa desarrollo
 > ## Sprint 1
-* [Listado de Historias](Listado-Historias)
+* [Listado de Historias SP1](Listado-Historias-SP1)
