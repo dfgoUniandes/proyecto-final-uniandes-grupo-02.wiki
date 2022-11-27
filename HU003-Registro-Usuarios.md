@@ -29,8 +29,6 @@
 |                         | \*  Al presionar el botón de "Crear Perfil", si toda la información esta completa la aplicación se debe dirigir a la vista de "Creación de Usuarios" |
 |                         | \*   |
 |                         | \*  |
-
-
-| Mockups                 | |
-| | |
+| Mockups                 |  |
+|  |  |
 | Autor | Elkin Rativa |
