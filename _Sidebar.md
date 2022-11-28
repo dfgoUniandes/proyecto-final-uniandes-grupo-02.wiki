@@ -32,7 +32,7 @@
 * [Modelos de arquitectura](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Modelos-de-arquitectura)
 
 > ## Experimento de verificación tecnologica
-* [Experimento de tecnologias a utilizar](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Experimento-de-arquitectura-2)
+* [Experimento de tecnologias a utilizar](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Experimento-de-verificaci%C3%B3n-tecnol%C3%B3gica)
 
 > ## Experimentos de Arquitectura
 * [Experimento de arquitectura 1](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Experimentos-de-Arquitectura)
