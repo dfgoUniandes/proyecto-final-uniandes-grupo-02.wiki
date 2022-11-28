@@ -45,7 +45,7 @@
 * [Mock-up Componente Web](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Mockup-Web)
 * [Mock-up Aplicación Movil](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Mockup-Movil)
 >> ## Patrones de diseño
-* [Patrones de diseño componentes]()
+* [Patrones de diseño componentes](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Accesibilidad,-internacionalizaci%C3%B3n-y-localizaci%C3%B3n)
 
 > ## Prototipos Navegabilidad
 
