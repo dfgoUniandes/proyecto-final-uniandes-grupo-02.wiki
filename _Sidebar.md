@@ -49,7 +49,7 @@
 
 > ## Prototipos Navegabilidad
 * [Prototipo de navegabilidad web](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Prototipo-Navegabilidad-Web)
-* [Prototipo de navegabilidad movil]()
+* [Prototipo de navegabilidad movil](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Prototipo-Navegabilidad-M%C3%B3vil)
 
 # Etapa desarrollo
 > ## Sprint 1
