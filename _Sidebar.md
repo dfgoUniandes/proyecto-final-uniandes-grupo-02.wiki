@@ -48,6 +48,8 @@
 * [Patrones de diseño componentes](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Accesibilidad,-internacionalizaci%C3%B3n-y-localizaci%C3%B3n)
 
 > ## Prototipos Navegabilidad
+* [Prototipo de navegabilidad web]()
+* [Prototipo de navegabilidad movil]()
 
 # Etapa desarrollo
 > ## Sprint 1
