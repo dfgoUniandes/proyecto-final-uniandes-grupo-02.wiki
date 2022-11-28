@@ -1,58 +1,52 @@
 # Experimento 2 - Escalabilidad
 
-# Experimento 1 - Disponibilidad
-
 ## Propósito del experimento.
-Comprobar y verificar el funcionamiento de la táctica de arquitectura para la detección de fallas, Monitor; enfocada en disponibilidad de la comunicación asíncrona .
+Comprobar y verificar el funcionamiento de una cola de mensajes es una forma de comunicación asíncrona de servicio a servicio que se usa en arquitecturas de microservicios
 
 ## Resultados esperados.
-Se espera que con el experimento se pueda verificar el estado de vida de los componentes el 100% de las veces 
+Se espera que con el experimento se pueda verificar el funcionamiento de una cola de mensajes es una forma de comunicación asíncrona.
 
 ## Recursos requeridos.
-Servidor de aplicación (Despliegue de Microservicios), Flask.
+Servidor de aplicación (Despliegue de Microservicios).
 
 ## Elementos de arquitectura involucrados.
 
-* Monitor, verificar el estado de los componentes.
-* Microservicios. Se encuentran en la vista funcional.
+* Microservicios. Cola de mensajería.
 
-![Modelos DermoApp - Vistas-Información drawio](https://user-images.githubusercontent.com/78925077/200217011-be6fecd3-22e2-41a5-aa57-57a08084d89e.png)
+![image](https://user-images.githubusercontent.com/78925077/204166857-309e3995-547a-4e8e-870d-cd9d10eb4b01.png)
 
-Como elementos involucrados en la arquitectura del experimento propuesto, mediante la vista de información como mecanismo para expresar las decisiones de diseño, de esta forma se pueden buscar los componentes que pueden comprometer la disponibilidad del sistema.
+Como elementos involucrados en la arquitectura del experimento propuesto, mediante la vista funcional como mecanismo para expresar las decisiones de diseño, de esta forma se pueden buscar los componentes que pueden comprometer la escalabilidad del sistema con la cola de mensajeria.
 
-API Gateway, Servir como punto único de superficie de entrada al sistema que por medio del patrón de fachada ocultar los microservicios al mismo tiempo que aloja el componente monitor.
- 
-Monitor, verificar el estado de los componentes por medio de la táctica de ping - echo.
-
-Microservicios, al hacer uso de microservicios se busca favorecer la disponibilidad de cada microservicio y del sistema en general ya que al presentarse una falla en uno no debería afectar el comportamiento de los demás.
+La cola de Mensajería recibirá información de los Microservicios y estará recibiendo ping-echo del monitor.
+Esta cola será la encargada de tener esta información que será consumida cada cierto tiempo por el componente sincronizador de BD.
 
 ## Esfuerzo estimado
-60 Horas
+20 Horas
 
 ### Distribución de esfuerzo
 |Integrante|Tareas a realizar|Esfuerzo estimado|
 |---|----|----|
-|Diego F. Garcia O|Realización de tareas relacionadas a la creación, integración e implementación de microservicio Sincronizador. Apoyo transversal.|15 Horas|
-|Jorge E. Pacheco R. |Realización de tareas relacionadas a la creación, integración e implementación de microservicio de instancia de registro de información. |15 Horas|
-|Oscar E. Cortes Medina|Realización de tareas relacionadas a la integración, ejecución e implementación API Gateway|15 Horas|
-|Javier Elkin Rativa|Realización de tareas relacionadas a la creación, integración e implementación de microservicio de instancia de verificación de táctica monitor.|15 Horas|
-
+|Diego F. Garcia O|Realización de tareas relacionadas a la creación de la cola de mensajeria. Apoyo transversal.|5 Horas|
+|Jorge E. Pacheco R. |Realización de tareas relacionadas a la integración de la cola de mensajeria. |5 Horas|
+|Oscar E. Cortes Medina|Realización de tareas relacionadas ejecución e implementación de la cola de mensajeria|5 Horas|
+|Javier Elkin Rativa|Realización de tareas relacionadas a la integración de la cola de mensajeria con el microservicio de instancia de verificación de táctica monitor.|5 Horas|
 
 ## Hipótesis de diseño
 
 ### Punto de sensibilidad 
-Componente monitor
+Cola de mensajeria
 
 ### Historia de arquitectura asociada 
-Todas
+* [GUP-27](https://proyecto-final-grupo-02-uniandes.atlassian.net/browse/GUP-27?atlOrigin=eyJpIjoiMzg2OWQ0ZjVjNDE0NDg5NGJlMTY5YWVhZWFiYWRiOTEiLCJwIjoiaiJ9)
+* [GUP-17](https://proyecto-final-grupo-02-uniandes.atlassian.net/browse/GUP-17?atlOrigin=eyJpIjoiYWY3ZDk1MjM0MGZlNDI2N2I4NzIxYzQzMmMzNTY0M2EiLCJwIjoiaiJ9)
 
 ### Nivel de incertidumbre 
-Medio-Alto: 8
+Medio-Alto: 7
 
 ### Estilo de arquitectura basado en microservicios.
 
 #### Atributos favorecidos
-* Disponibilidad 
+* Escalabilidad 
 * Bajo Acoplamiento
 
 #### Atributos desfavorecidos
@@ -60,22 +54,16 @@ Medio-Alto: 8
 
 ### Tácticas de Arquitectura asociadas al experimento
 
-Monitor
+Cola de mensajeria
 
-![image](https://user-images.githubusercontent.com/78925077/200217712-960a58dc-9c34-4e59-a4fe-c16d2f18af12.png)
+![image](https://user-images.githubusercontent.com/78925077/204167238-ff87c2b4-5e97-48d2-a6f5-50f68a9b218d.png)
 
-Usar un componente monitor dentro del API Gateway para revisar el estado de cada uno de los microservicios por medio de la táctica de ping - echo. El experimento se centrará en la configuración de la técnica desde el API Gateway y como esta manejara los eventos recibidos de cada microservicio
+Usar una cola de mensajería para favorecer la disponibilidad y latencia del sistema delegando la comunicación asíncrona con los microservicios de notificaciones y reportes sin comprometer la respuesta de los demás servicios.
 
 ### Listado de componentes (Microservicios) involucrados en el experimento
 
-#### Monitor - API Gateway
-El propósito del monitor es vigilar el estado de los microservicios presentes en el sistema y generar un diagnóstico de estos y a partir de esto tomar decisiones de escalabilidad.
-
-#### Reportes
-Generar los reportes necesarios para el médico. Para el experimento se espera que este MS responda su estado de salud mediante el endpoint de /health
-
-#### Notificaciones
-Generar notificaciones a los pacientes cuando se realiza un diagnóstico. Para el experimento se espera que este MS responda su estado de salud mediante el endpoint de /health.
+#### Cola de mensajeria
+Manejar los mensajes para los servicios de reportes y notificaciones, se espera que transmita los mensajes a los servicios interesados 
 
 ### Tecnología asociada con el experimento
 
