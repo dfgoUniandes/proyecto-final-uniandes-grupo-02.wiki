@@ -3,9 +3,6 @@
 ## Propósito del experimento.
 Verificar el correcto funcionamiento de la tecnología de programación escogida para la capa de frontend (implementación del componente web y componente móvil). Se quiere  utilizar una misma tecnología de desarrollo para este caso Ionic funcionando como una PWA. 
 
-## Justificación de la seleccion de experimento.
-Segun la indicación del docente es posible realizar la experimentación para la verificación de las tecnologias a utilizar. 
-
 ## Resultados esperados.
 * Se espera que con el experimento se pueda verificar la implementación de la tecnología escogida para el componente web.
 * Se espera que con el experimento se pueda verificar la implementación de la tecnología escogida para el componente móvil.
