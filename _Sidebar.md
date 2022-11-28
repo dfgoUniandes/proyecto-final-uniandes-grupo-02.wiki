@@ -40,9 +40,12 @@
 * [Experimento de arquitectura 2](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Experimento-2)
   > [Resultados de experimento 2](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Experimento-2-resultado)
 
-> ## Mockups
+> # Diseño de componentes 
+>> ## Mockups
 * [Mock-up Componente Web](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Mockup-Web)
 * [Mock-up Aplicación Movil](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Mockup-Movil)
+>> ## Patrones de diseño
+* [Patrones de diseño componentes]()
 
 > ## Prototipos Navegabilidad
 
