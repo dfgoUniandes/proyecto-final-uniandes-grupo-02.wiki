@@ -6,8 +6,6 @@ MISW-4501 - Proyecto Final - Inicio 2022-15
 
 Poner en práctica la mayor cantidad de habilidades y conocimientos adquiridos durante la maestría. Se busca que los estudiantes, conformen un equipo de trabajo de alto rendimiento y se enfrenten a la solución de un problema de tamaño medio, en la que se deben incorporarar tecnologías web, desarrollo para móviles, despliegue en la nube, diseño y arquitectura de la solución, diseño y ejecución de pruebas automatizadas, entre otras actividades, contando siempre con un esquema de trabajo ágil y una adecuada gestión del proyecto.
 
-## Enunciado de proyecto a resolver
-
 # DermoApp
 
 DermoApp es un emprendimiento de base tecnológica que desea incursionar en el campo de la telemedicina, particularmente en el campo de la tele-dermatología.
