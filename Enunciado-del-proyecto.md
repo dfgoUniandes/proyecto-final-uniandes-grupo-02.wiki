@@ -1,5 +1,3 @@
-# Enunciado del proyecto
-
 ## DermoApp
 
 DermoApp es un emprendimiento de base tecnológica que desea incursionar en el campo de la telemedicina, particularmente en el campo de la tele dermatología. <br>
