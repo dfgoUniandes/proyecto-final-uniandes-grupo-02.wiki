@@ -15,3 +15,5 @@ DermoApp es un emprendimiento de base tecnológica que desea incursionar en el c
 El objetivo de DermoApp es apoyar a pacientes con problemas dermatológicos en el diagnóstico y tratamiento de lesiones dermatológicas, así como en la localización de dermatólogos especializados cercanos a las zonas en las que habita un paciente, cuando sea posible.
 
 DermoApp busca unir a pacientes y doctores de forma que la distancia no sea un obstáculo para tener un primer diagnóstico en problemas dermatológicos.
+
+Para informacion mas detallada del enunciado del proyecto puede ir al siguiente link: [DermoApp]()
