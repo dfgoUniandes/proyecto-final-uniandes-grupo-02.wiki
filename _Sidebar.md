@@ -59,3 +59,5 @@
 * [HU003 - Registro de usuarios](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU003-Registro-Usuarios)
 * [HU004 - Registro de consultas](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU004-Registro-Consultas)
 * [HU005 - Tipo de diagnostico](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU005-Tipo-Diagnostico)
+
+# Lecciones aprendidas proyecto final 1
