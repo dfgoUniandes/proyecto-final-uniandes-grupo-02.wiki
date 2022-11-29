@@ -16,4 +16,4 @@ El objetivo de DermoApp es apoyar a pacientes con problemas dermatológicos en e
 
 DermoApp busca unir a pacientes y doctores de forma que la distancia no sea un obstáculo para tener un primer diagnóstico en problemas dermatológicos.
 
-Para informacion mas detallada del enunciado del proyecto puede ir al siguiente link: [DermoApp]()
+Para informacion mas detallada del enunciado del proyecto puede ir al siguiente link: [DermoApp](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Enunciado-del-proyecto)
