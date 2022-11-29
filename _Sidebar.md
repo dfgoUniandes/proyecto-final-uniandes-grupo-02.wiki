@@ -58,6 +58,7 @@
 * [HU002 - Validación de Medicos](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU002-Validaci%C3%B3n-Medicos)
 * [HU003 - Registro de usuarios](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU003-Registro-Usuarios)
 * [HU004 - Registro de consultas](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU004-Registro-Consultas)
-* [HU005 - Tipo de diagnostico](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU005-Tipo-Diagnostico)
+* [HU005 - Tipo de diagnóstico](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU005-Tipo-Diagnostico)
 
 # Lecciones aprendidas proyecto final 1
+* [Retrospectiva DAKI](Retrospectiva-Daki)
