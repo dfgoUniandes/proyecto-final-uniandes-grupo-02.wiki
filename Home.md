@@ -1,4 +1,4 @@
-# Bienvinidos al proyecto final del grupo 02 - MISW-4501 
+# Bienvenidos al proyecto final del grupo 02 - MISW-4501 
 
 Conozca a los [Integrantes del grupo](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Equipo-de-trabajo)
 
