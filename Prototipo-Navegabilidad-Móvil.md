@@ -1,4 +1,4 @@
 # Prototipo Navegabilidad Móvil
 
-![Modelos DermoApp V2- Vistas-Navegación-Web](https://user-images.githubusercontent.com/78925077/205119634-5ac99f67-df2c-477b-b980-b2a34c30dcb7.png)
+![Modelos DermoApp V2- Vistas-Navegación-Web3](https://user-images.githubusercontent.com/78925077/205130761-77dcea6a-325b-470d-94f0-69f00b0789c8.png)
 
