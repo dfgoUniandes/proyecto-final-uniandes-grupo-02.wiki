@@ -1,3 +1,3 @@
 # Prototipo Navegabilidad Web
 
-![Modelos DermoApp V2- Vistas-Navegación-Web](https://user-images.githubusercontent.com/78925077/204176986-b22caa1e-bd50-4bbf-8b31-eca038efa0d5.png)
+![Modelos DermoApp V2- Vistas-Navegación-Web3](https://user-images.githubusercontent.com/78925077/205131326-2f1498ec-55e7-4681-ba6b-c12800af6868.png)
