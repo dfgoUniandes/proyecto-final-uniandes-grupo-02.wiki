@@ -59,7 +59,7 @@ Para la revisión del estado del proyecto se debe seguir el siguiente orden.
 * [Prototipo de navegabilidad movil](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Prototipo-Navegabilidad-M%C3%B3vil)
 
 >> ## 2.10 Guia de usuario
-* [Guia de usuario para utilización de plataforma]()
+* [Guia de usuario para utilización de plataforma](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Gu%C3%ADa-de-usuario-para-utilizaci%C3%B3n-de-plataforma)
 
 # 3. Etapa desarrollo
 > ## 3.1 Sprint 1
