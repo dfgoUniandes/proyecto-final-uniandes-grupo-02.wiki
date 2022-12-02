@@ -47,7 +47,7 @@ Para la revisión del estado del proyecto se debe seguir el siguiente orden.
 * [Experimento de arquitectura 2](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Experimento-2)
   > [Resultados de experimento 2](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Experimento-2-resultado)
 
-> # 2.8 Diseño de componentes 
+> ## 2.8 Diseño de componentes 
 >> ## Mockups
 * [Mock-up Componente Web](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Mockup-Web)
 * [Mock-up Aplicación Movil](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Mockup-Movil)
@@ -59,7 +59,7 @@ Para la revisión del estado del proyecto se debe seguir el siguiente orden.
 * [Prototipo de navegabilidad movil](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Prototipo-Navegabilidad-M%C3%B3vil)
 
 # 3. Etapa desarrollo
-> ## 2.1 Sprint 1
+> ## 3.1 Sprint 1
 >> [Listado de Historias SP1](Listado-Historias-SP1)
 * [HU001 - Registro de Medicos](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU001-Registro-Medicos)
 * [HU002 - Validación de Medicos](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU002-Validaci%C3%B3n-Medicos)
