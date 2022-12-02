@@ -48,15 +48,18 @@ Para la revisión del estado del proyecto se debe seguir el siguiente orden.
   > [Resultados de experimento 2](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Experimento-2-resultado)
 
 > ## 2.8 Diseño de componentes 
->> ## Mockups
+>> ## 2.8.1 Mockups
 * [Mock-up Componente Web](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Mockup-Web)
 * [Mock-up Aplicación Movil](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Mockup-Movil)
->> ## Patrones de diseño
+>> ## 2.8.2 Patrones de diseño
 * [Patrones de diseño componentes](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Accesibilidad,-internacionalizaci%C3%B3n-y-localizaci%C3%B3n)
 
 > ## 2.9 Prototipos Navegabilidad
 * [Prototipo de navegabilidad web](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Prototipo-Navegabilidad-Web)
 * [Prototipo de navegabilidad movil](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Prototipo-Navegabilidad-M%C3%B3vil)
+
+>> ## 2.10 Guia de usuario
+* [Guia de usuario para utilización de plataforma]()
 
 # 3. Etapa desarrollo
 > ## 3.1 Sprint 1
