@@ -51,6 +51,9 @@
 * [Prototipo de navegabilidad web](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Prototipo-Navegabilidad-Web)
 * [Prototipo de navegabilidad movil](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Prototipo-Navegabilidad-M%C3%B3vil)
 
+>> ## Guia de usuario
+* [Guia de usuario para utilización de plataforma](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Gu%C3%ADa-de-usuario-para-utilizaci%C3%B3n-de-plataforma)
+
 # Etapa desarrollo
 > ## Sprint 1
 >> [Listado de Historias SP1](Listado-Historias-SP1)
