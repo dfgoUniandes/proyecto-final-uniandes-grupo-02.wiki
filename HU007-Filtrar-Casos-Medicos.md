@@ -6,6 +6,7 @@
 | Descripción             | Como médico quiero filtrar casos médicos para encontrar casos médicos que se ajusten a una especialidad. |
 | Criterios de Aceptación | \*  Para acceder a los casos médicos se podrá hacer desde el botón “Casos médicos” del menú lateral o desde el botón “VER CASOS MÉDICOS” de la descripción de la pantalla de inicio. |
 |                         | \*  La vista de casos médicos se comprende una funcionalidad para filtrar los casos médicos por especialidad. |
+|                         | \*  Debe aparecer un elemento dropdown para poder seleccionar la especialidad a filtrar |
 |                         | \*  Al realizar la acción de filtrar deben aparecer las columnas de identificador caso medico, nombre de paciente, descripción breve y comando de selección. |
 |                         | \*  Los campos Nombre y descripción deben ser alfanuméricos. |
 |                         | \*  El campo Numero(índice) debe ser numérico. |
