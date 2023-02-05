@@ -68,7 +68,7 @@
 * [HU006 - Consultar casos medicos](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU006-Consultar-Casos-M%C3%A9dicos)
 * [HU007 - Filtrar casos medicos](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU007-Filtrar-Casos-Medicos)
 * [HU008 - Seleccion de casos medicos](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU008-Selecci%C3%B3n-De-Casos-M%C3%A9dicos)
-* [HU009 - Diagnostico medico]()
+* [HU009 - Diagnostico medico](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU009-Diagnostico-Medico)
 
 # Lecciones aprendidas proyecto final 1
 * [Retrospectiva DAKI](Retrospectiva-Daki)
