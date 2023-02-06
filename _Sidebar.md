@@ -63,6 +63,8 @@
 * [HU004 - Registro de consultas](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU004-Registro-Consultas)
 * [HU005 - Tipo de diagnóstico](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU005-Tipo-Diagnostico)
 
+>> [Retrospectiva Sprint 1]()
+
 > ## Sprint 2
 >> [Listado de Historias SP2](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Listoria-de-Historias-SP2)
 * [HU006 - Consultar casos medicos](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU006-Consultar-Casos-M%C3%A9dicos)
