@@ -2,7 +2,7 @@
 
 | **Identificador**       | **HU010**                                                                                                                           |
 | ----------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Nombre                  | Consultar Casos Médicos                                                                                                               |
+| Nombre                  | Notificaciones de diagnostico                                                                                                              |
 | Descripción             | Como paciente quiero recibir notificaciones del diagnóstico para estar enterado de las actualizaciones de mi caso médico. |
 | Criterios de Aceptación | \* Cuando se realice un diagnóstico de un caso médico, el paciente debe recibir una notificación "push" indicando que recibió un nuevo diagnostico |
 |                         | \* Desde la página de home, en el menú debe haber una opción de "Notificaciones"   |
