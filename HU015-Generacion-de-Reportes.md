@@ -1,5 +1,3 @@
-HU015 Generación de Reportes
-
 ## HU015 Generación de Reportes
 
 | **Identificador**       | **HU015**                                                                                                                           |
