@@ -9,4 +9,4 @@
 |                         | \* Al seleccionar la opción de "Notificaciones" debe navegar a la vista de notificaciones   |
 |                         | \* En la vista de Notificaciones se debe ver el listado de todas las notificaciones recibidas por el paciente   |
 | Mockups                 |  |
-| Autor | Diego Garcia |
+| Autor | Elkin Rativa |
