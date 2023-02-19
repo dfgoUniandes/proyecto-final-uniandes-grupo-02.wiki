@@ -72,5 +72,17 @@
 * [HU008 - Seleccion de casos medicos](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU008-Selecci%C3%B3n-De-Casos-M%C3%A9dicos)
 * [HU009 - Diagnostico medico](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU009-Diagnostico-Medico)
 
+>> [Retrospectiva Sprint 2](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Retrospectiva-2)
+
+> ## Sprint 3
+>> [Listado de Historias SP3](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Listoria-de-Historias-SP3)
+* [HU010 - Notificaciones de diagnostico](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU010-Notificaciones-de-Diagnostico)
+* [HU011 - Administrar Historias Clinicas](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU011-Administrar-Historias-Clinicas)
+* [HU012 - Consultar Historias Clinicas](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU012-Consultar-Historias-Clinicas)
+* [HU013 - Diagnostico Automatico](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU013-Diagnostico-Automatico)
+* [HU014 - Consultar Agenda](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU014-Consultar-Agenda)
+* [HU015 - Generacion de Reportes](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU015-Generacion-de-Reportes)
+* [HU016 - Filtro de Reporte](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU016-Filtro-de-Reporte)
+
 # Lecciones aprendidas proyecto final 1
 * [Retrospectiva DAKI](Retrospectiva-Daki)
