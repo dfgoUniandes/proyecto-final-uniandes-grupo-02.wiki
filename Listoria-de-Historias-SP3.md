@@ -2,7 +2,10 @@
 
 | Identificador | Nombre | Descripción |
 |---------------|--------|-------------|
-| [HU006](HU006-Consultar-Casos-Médicos) | Consultar Casos Médicos | Como médico quiero consultar los casos médicos para conocer el caso del paciente y poder generar un diagnóstico. |
-| [HU007](HU007-Filtrar-Casos-Medicos) | Filtrar casos Médicos | Como médico quiero filtrar casos médicos para encontrar casos médicos que se ajusten a una especialidad. |
-| [HU008](HU008-Selección-De-Casos-Médicos) | Selección de casos Médicos | Como médico quiero seleccionar los casos médicos para decidir cual caso se acerca más a mis intereses. |
-| [HU009](HU009-Diagnostico-Medico) | Diagnostico Medico | Como médico quiero generar diagnósticos médicos para dar solución a un caso expuesto por un paciente. |
+| [HU010](HU010-Notificaciones-de-Diagnostico) | Notificaciones de diagnostico | Como paciente quiero recibir notificaciones del diagnóstico para estar enterado de las actualizaciones de mi caso médico. |
+| [HU011](HU011-Administrar-Historias-Clinicas) | Administrar Historias Clínicas | Como médico quiero administrar las historias clínicas de los pacientes para agregar nuevos registros a la historia clínica de los pacientes.|
+| [HU012](HU012-Consultar-Historias-Clinicas) | Consultar Historias Clínicas | Como médico quiero consultar las historias clínicas para conocer la información consolidada para el paciente. |
+| [HU013](HU013-Diagnostico-Automatico) | Diagnostico Automático | Como paciente quiero recibir un diagnóstico automático para tener una visión general del caso médico registrado. |
+| [HU014](HU014-Consultar-Agenda) | Consultar Agenda | Como médico quiero consultar mi agenda para visualizar mis citas pendientes|
+| [HU015](HU015-Generacion-de-Reportes) | Generación de Reportes | Como médico quiero generar reportes para tener información consolidada de los casos médicos. |
+| [HU016](HU016-Filtro-de-Reporte) | Filtro de Reporte | Como médico quiero filtrar información para tener un reporte de la información que quiero generar. |
