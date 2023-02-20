@@ -8,7 +8,7 @@
 |                         | \* En primer lugar si el paciente solicitó una diagnóstico automático, la aplicación se encarga de enviar los datos de la consulta a un servicio de ontología en línea. |
 |                         | \* El resultado arrojado por la ontología es un conjunto de diferentes diagnósticos con porcentajes de certitud.  |
 |                         | \* Si el paciente decide el uso de un diagnóstico automático, la aplicación muestra los resultados obtenidos por el servicio de ontología. |
-|                         | \*  Se muestran los resultados cuyo porcentaje de certitud sea superior a un cierto valor.  |
+|                         | \*  Se muestran los resultados cuyo porcentaje de certitud sea superior a un 70%.  |
 | Mockups                 |  |
 | |  |
 | |  |
