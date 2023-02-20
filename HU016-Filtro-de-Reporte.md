@@ -11,7 +11,5 @@
 |                         | \*    |
 |                         | \*    |
 |                         | \*    |
-| Mockups                 |  |
-| |  |
-| |  |
+| Mockups                 | ![image](https://user-images.githubusercontent.com/78925077/219983478-33983a9d-9fbc-48d0-b430-37e3b794c8d7.png) |
 | Autor | Diego Garcia |
