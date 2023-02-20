@@ -10,6 +10,4 @@
 |                         | \* Si el paciente decide el uso de un diagnóstico automático, la aplicación muestra los resultados obtenidos por el servicio de ontología. |
 |                         | \*  Se muestran los resultados cuyo porcentaje de certitud sea superior a un 70%.  |
 | Mockups                 |  |
-| |  |
-| |  |
 | Autor | Diego Garcia |
