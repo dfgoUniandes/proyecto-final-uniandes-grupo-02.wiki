@@ -71,7 +71,7 @@ Se listarán los casos médicos con el nombre del paciente, la descripción del 
 
 Para acceder a esta vista de detalle de la consulta se debe dar clic en el botón de “SELECCIONAR” del listado de los casos médicos.
 
-![image](https://user-images.githubusercontent.com/78925077/205190975-afce7dce-0743-4179-b646-43ab8b1e755a.png)
+![image](https://user-images.githubusercontent.com/78925077/224563189-924fda07-deab-4a98-996b-300ed87d245e.png)
 
 Al ingresar se observan los siguientes campos:
 
