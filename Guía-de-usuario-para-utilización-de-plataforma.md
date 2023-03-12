@@ -63,7 +63,7 @@ El menú lateral está compuesto por los siguientes ítems:
 
 Para acceder a los casos médicos se podrá hacer desde el botón “Casos médicos” del menú lateral o desde el botón “VER CASOS MÉDICOS” de la descripción de la pantalla de inicio.
 
-![image](https://user-images.githubusercontent.com/78925077/205190915-237ac30e-03fe-4781-8be0-4578a65ffed4.png)
+![image](https://user-images.githubusercontent.com/78925077/224563267-2ca833dc-0c89-4369-adc4-de09941f646f.png)
 
 Se listarán los casos médicos con el nombre del paciente, la descripción del caso y el botón de seleccionar para que se pueda observar el caso en específico.
 
