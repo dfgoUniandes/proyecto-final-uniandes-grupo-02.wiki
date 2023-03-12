@@ -95,7 +95,7 @@ El médico diligenciará el formato y enviara el diagnostico dando clic en el bo
 
 Para acceder a las historias clínicas se debe hacer clic en el botón “Historias Clínicas” del menú lateral.
 
-![image](https://user-images.githubusercontent.com/78925077/205191294-649118e5-6e96-4f87-8e45-891a1da3e542.png)
+![image](https://user-images.githubusercontent.com/78925077/224563555-3bd7ed8a-3f56-4f47-a524-342d51f05d42.png)
 
 Desde esta vista el médico tendrá acceso a las historias clínicas de los pacientes registrados en la plataforma.
 
