@@ -84,5 +84,10 @@
 * [HU015 - Generacion de Reportes](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU015-Generacion-de-Reportes)
 * [HU016 - Filtro de Reporte](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/HU016-Filtro-de-Reporte)
 
+>> [Retrospectiva Sprint 3](https://github.com/dfgoUniandes/proyecto-final-uniandes-grupo-02/wiki/Retrospectiva-3)
+
 # Lecciones aprendidas proyecto final 1
-* [Retrospectiva DAKI](Retrospectiva-Daki)
+* [Retrospectiva DAKI I](Retrospectiva-Daki)
+
+# Lecciones aprendidas proyecto final 2
+* [Retrospectiva DAKI II](Retrospectiva-Daki-II)
