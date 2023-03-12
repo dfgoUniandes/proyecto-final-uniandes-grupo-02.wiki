@@ -29,7 +29,7 @@ Para realizar el registro se debe acceder al formulario donde encontrara los sig
 * Contraseña: Campo de contraseña que usara el usuario para ingresar a la plataforma.
 * Confirmar contraseña: Campo para confirmar la contraseña, debe ser igual al campo anterior.
 
-![image](https://user-images.githubusercontent.com/78925077/205190617-ddfd7835-e637-4b8f-90de-dbafec5bd140.png)
+![image](https://user-images.githubusercontent.com/78925077/224560836-c92d0c95-e61b-424f-9f86-86efac88af6b.png)
 
 El botón de “REGISTRARSE” estará bloqueado hasta que el usuario complete correctamente el formulario.
 
@@ -42,7 +42,7 @@ Para iniciar sesión debe acceder al formulario donde encontrara los siguientes 
 * Usuario: Nombre de usuario que tiene la persona dentro de la plataforma.
 * Contraseña: Contraseña creada por el usuario en el registro de la plataforma.
 
-![image](https://user-images.githubusercontent.com/78925077/205190729-f3e7c5bd-79d2-4c8f-b73f-d93495fe2612.png)
+![image](https://user-images.githubusercontent.com/78925077/224561134-9bab7d0a-92aa-4283-bc1f-c2518c11dfb5.png)
 
 Al digitar los datos requeridos se debe hacer clic en el botón “INICIAR SESIÓN”.
 
