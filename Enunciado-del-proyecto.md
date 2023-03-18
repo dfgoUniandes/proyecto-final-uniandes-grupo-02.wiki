@@ -31,3 +31,5 @@ las fotos de las lesiones enviadas. Si el médico se siente interesado por el ca
 En caso de estar interesado, el médico realiza el análisis del caso y elabora un diagnóstico y lo comunica al paciente, quien lo recibe en su aplicación móvil.
 
 * El primer contacto entre médico y paciente se da cuando el médico informa el diagnóstico al paciente.
+* El paciente puede aceptar el diagnóstico o puede rechazarlo en cuyo caso, el problema se vuelve a poner como disponible para otros médicos.
+* Si el paciente acepta el diagnóstico, puede solicitar el tratamiento con el medico, en cuyo caso debe realizar el pago de la consulta. El Sistema coordina la cita presencial entre medico y paciente.
